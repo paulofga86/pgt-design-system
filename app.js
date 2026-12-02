@@ -140,7 +140,7 @@
   // ---------- navegação lateral ----------
   var ORDEM = ['Foundations', 'Controls', 'Form', 'Data Display', 'Feedback', 'Navigation', 'Overlay', 'Layout', 'Patterns'];
   var NOMECAT = {
-    'Foundations': 'Fundamentos', 'Controls': 'Controles', 'Form': 'Formulário',
+    'Foundations': 'Base visual', 'Controls': 'Controles', 'Form': 'Formulário',
     'Data Display': 'Exibição de dados', 'Feedback': 'Aviso ao usuário', 'Navigation': 'Navegação',
     'Overlay': 'Sobreposição', 'Layout': 'Estrutura de página', 'Patterns': 'Padrões'
   };

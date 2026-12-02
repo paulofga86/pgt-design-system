@@ -88,7 +88,7 @@ Viradas: sm 575px, md 992px, lg 1280px, xl 1600px.
 
 Todos são elementos Angular com prefixo `ds-pgt-`. A coluna **Propriedades** traz só o que aparece no HTML gerado; o que o Angular passa por ligação não é visível e está ausente de propósito.
 
-### Fundamentos
+### Base visual
 
 | Peça | Tag | Para que serve | Propriedades vistas | Exemplos |
 |---|---|---|---|---|
@@ -189,7 +189,7 @@ Todos são elementos Angular com prefixo `ds-pgt-`. A coluna **Propriedades** tr
 
 ## 5. Quando usar cada peça
 
-### Fundamentos
+### Base visual
 
 **Icon** (`ds-pgt-icon`) — Todo ícone é decorativo ou semântico. Decorativo acompanha texto e fica escondido do leitor de tela; semântico anda sozinho e precisa de rótulo.
 - Use: Reforçar o sentido de um botão ou de um status. / Alinhar listas, com a largura fixa. / Indicar carregamento, com a animação.
