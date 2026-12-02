@@ -60,7 +60,7 @@
     f.name = nome;
     f.title = 'Exemplo renderizado';
     f.setAttribute('scrolling', 'no');
-    f.src = 'ds/preview.html';
+    f.src = 'ds/preview.html?v=2';
     caixa.appendChild(f);
   }
 
