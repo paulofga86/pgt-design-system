@@ -1,0 +1,32 @@
+{
+ "componente": "Progress Bar",
+ "tag": "ds-pgt-progress-bar",
+ "categoria": "Feedback",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-percentuais.html",
+   "nome": "Percentuais",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-progresso-indeterminado.html",
+   "nome": "Progresso indeterminado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-valor-oculto.html",
+   "nome": "Valor oculto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-unidade-personalizada.html",
+   "nome": "Unidade personalizada",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

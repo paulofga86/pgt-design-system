@@ -1,0 +1,67 @@
+{
+ "componente": "File Upload",
+ "tag": "ds-pgt-file-upload",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-arquivo-nico.html",
+   "nome": "Arquivo único",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-mltiplos-arquivos.html",
+   "nome": "Múltiplos arquivos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-apenas-imagens.html",
+   "nome": "Apenas imagens",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-apenas-pdf.html",
+   "nome": "Apenas PDF",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-limite-de-tamanho.html",
+   "nome": "Limite de tamanho",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-campo-obrigatrio.html",
+   "nome": "Campo obrigatório",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-estado-invlido.html",
+   "nome": "Estado inválido",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-sem-lista-de-arquivos.html",
+   "nome": "Sem lista de arquivos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-sem-boto-remover.html",
+   "nome": "Sem botão remover",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-sem-validao.html",
+   "nome": "Sem validação",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

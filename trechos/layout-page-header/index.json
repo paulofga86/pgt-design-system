@@ -1,0 +1,77 @@
+{
+ "componente": "Page Header",
+ "tag": "ds-pgt-page-header",
+ "categoria": "Layout",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-apenas-ttulo.html",
+   "nome": "Apenas título",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-ttulo-como-h2.html",
+   "nome": "Título como h2",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-com-subttulos.html",
+   "nome": "Com subtítulos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-subttulos-com-html.html",
+   "nome": "Subtítulos com HTML",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-com-informao.html",
+   "nome": "Com informação",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-com-alerta.html",
+   "nome": "Com alerta",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-com-alerta-e-informao.html",
+   "nome": "Com alerta e informação",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-com-lista-de-mensagens.html",
+   "nome": "Com lista de mensagens",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-sem-suzi.html",
+   "nome": "Sem Suzi",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-suzi-padro.html",
+   "nome": "Suzi padrão",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-suzi-informao.html",
+   "nome": "Suzi informação",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-suzi-alerta.html",
+   "nome": "Suzi alerta",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "14-suzi-erro.html",
+   "nome": "Suzi erro",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "componente": "Footer",
+ "tag": "ds-pgt-footer",
+ "categoria": "Layout",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-defeso-eleitoral.html",
+   "nome": "Defeso eleitoral",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

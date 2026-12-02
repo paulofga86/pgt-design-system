@@ -1,0 +1,37 @@
+{
+ "componente": "Legend",
+ "tag": "ds-pgt-legend",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-ttulo-padro.html",
+   "nome": "Título padrão",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-ttulo-customizado.html",
+   "nome": "Título customizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-itens-em-linha.html",
+   "nome": "Itens em linha",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-texto-longo-em-tela-pequena.html",
+   "nome": "Texto longo em tela pequena",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-sem-itens-nada-exibido.html",
+   "nome": "Sem itens (nada é exibido)",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

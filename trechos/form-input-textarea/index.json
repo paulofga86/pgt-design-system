@@ -1,0 +1,82 @@
+{
+ "componente": "Input Textarea",
+ "tag": "ds-pgt-input-textarea",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-obrigatrio.html",
+   "nome": "Obrigatório",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-erro.html",
+   "nome": "Com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-obrigatrio-com-erro.html",
+   "nome": "Obrigatório com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-limite-de-caracteres.html",
+   "nome": "Com limite de caracteres",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-converter-para-maisculas.html",
+   "nome": "Converter para maiúsculas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sem-contador-de-caracteres.html",
+   "nome": "Sem contador de caracteres",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-com-redimensionamento-automtico.html",
+   "nome": "Com redimensionamento automático",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-somente-leitura.html",
+   "nome": "Somente leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-sem-label-visvel.html",
+   "nome": "Sem label visível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-com-mais-linhas.html",
+   "nome": "Com mais linhas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-com-autocomplete.html",
+   "nome": "Com autocomplete",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "14-contador-prximo-do-limite.html",
+   "nome": "Contador próximo do limite",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "15-auto-resize-com-contedo.html",
+   "nome": "Auto resize com conteúdo",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "componente": "Modal",
+ "tag": "ds-pgt-modal",
+ "categoria": "Overlay",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-overlay-modal--playground.png"
+  },
+  {
+   "arquivo": "02-modal-padrao.html",
+   "nome": "Modal Padrao",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--modal-padrao.png"
+  },
+  {
+   "arquivo": "03-sem-botao-fechar.html",
+   "nome": "Sem Botao Fechar",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--sem-botao-fechar.png"
+  },
+  {
+   "arquivo": "04-fechamento-pelo-backdrop.html",
+   "nome": "Fechamento Pelo Backdrop",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--fechamento-pelo-backdrop.png"
+  },
+  {
+   "arquivo": "05-sem-fechamento-por-escape.html",
+   "nome": "Sem Fechamento Por Escape",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--sem-fechamento-por-escape.png"
+  },
+  {
+   "arquivo": "06-maximizable.html",
+   "nome": "Maximizable",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--maximizable.png"
+  },
+  {
+   "arquivo": "07-inicialmente-maximizado.html",
+   "nome": "Inicialmente Maximizado",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--inicialmente-maximizado.png"
+  },
+  {
+   "arquivo": "08-largura-pequena.html",
+   "nome": "Largura Pequena",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--largura-pequena.png"
+  },
+  {
+   "arquivo": "09-largura-grande.html",
+   "nome": "Largura Grande",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--largura-grande.png"
+  },
+  {
+   "arquivo": "10-com-formulario.html",
+   "nome": "Com Formulario",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--com-formulario.png"
+  },
+  {
+   "arquivo": "11-conteudo-longo.html",
+   "nome": "Conteudo Longo",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--conteudo-longo.png"
+  },
+  {
+   "arquivo": "12-alternancia-entre-modais.html",
+   "nome": "Alternancia Entre Modais",
+   "imagemEstadoAberto": "shots/components-overlay-modal-exemplos--alternancia-entre-modais.png"
+  }
+ ]
+}

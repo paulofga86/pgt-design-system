@@ -1,0 +1,57 @@
+{
+ "componente": "Confirm Dialog",
+ "tag": "ds-pgt-confirm-dialog",
+ "categoria": "Overlay",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog--playground.png"
+  },
+  {
+   "arquivo": "02-confirmacao-padrao.html",
+   "nome": "Confirmacao Padrao",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--confirmacao-padrao.png"
+  },
+  {
+   "arquivo": "03-excluir-registro.html",
+   "nome": "Excluir Registro",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--excluir-registro.png"
+  },
+  {
+   "arquivo": "04-salvar-alteracoes.html",
+   "nome": "Salvar Alteracoes",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--salvar-alteracoes.png"
+  },
+  {
+   "arquivo": "05-apenas-confirmacao.html",
+   "nome": "Apenas Confirmacao",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--apenas-confirmacao.png"
+  },
+  {
+   "arquivo": "06-apenas-cancelamento.html",
+   "nome": "Apenas Cancelamento",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--apenas-cancelamento.png"
+  },
+  {
+   "arquivo": "07-sem-botao-fechar.html",
+   "nome": "Sem Botao Fechar",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--sem-botao-fechar.png"
+  },
+  {
+   "arquivo": "08-sem-fechamento-por-escape.html",
+   "nome": "Sem Fechamento Por Escape",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--sem-fechamento-por-escape.png"
+  },
+  {
+   "arquivo": "09-fechamento-pelo-backdrop.html",
+   "nome": "Fechamento Pelo Backdrop",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--fechamento-pelo-backdrop.png"
+  },
+  {
+   "arquivo": "10-largura-customizada.html",
+   "nome": "Largura Customizada",
+   "imagemEstadoAberto": "shots/components-overlay-confirm-dialog-exemplos--largura-customizada.png"
+  }
+ ]
+}

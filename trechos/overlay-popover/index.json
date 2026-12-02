@@ -1,0 +1,62 @@
+{
+ "componente": "Popover",
+ "tag": "ds-pgt-popover",
+ "categoria": "Overlay",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-overlay-popover--playground.png"
+  },
+  {
+   "arquivo": "02-posio-automtica.html",
+   "nome": "Posição automática",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--posicao-automatica.png"
+  },
+  {
+   "arquivo": "03-posio-superior.html",
+   "nome": "Posição superior",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--posicao-superior.png"
+  },
+  {
+   "arquivo": "04-posio-inferior.html",
+   "nome": "Posição inferior",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--posicao-inferior.png"
+  },
+  {
+   "arquivo": "05-posio-esquerda.html",
+   "nome": "Posição à esquerda",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--posicao-esquerda.png"
+  },
+  {
+   "arquivo": "06-posio-direita.html",
+   "nome": "Posição à direita",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--posicao-direita.png"
+  },
+  {
+   "arquivo": "07-menu-de-aes.html",
+   "nome": "Menu de ações",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--menu-de-acoes.png"
+  },
+  {
+   "arquivo": "08-com-contedo-interativo.html",
+   "nome": "Com conteúdo interativo",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--com-conteudo-interativo.png"
+  },
+  {
+   "arquivo": "09-largura-customizada.html",
+   "nome": "Largura customizada",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--largura-customizada.png"
+  },
+  {
+   "arquivo": "10-offset-customizado.html",
+   "nome": "Offset customizado",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--offset-customizado.png"
+  },
+  {
+   "arquivo": "11-sem-foco-automtico.html",
+   "nome": "Sem foco automático",
+   "imagemEstadoAberto": "shots/components-overlay-popover-exemplos--sem-foco-automatico.png"
+  }
+ ]
+}

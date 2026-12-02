@@ -1,0 +1,37 @@
+{
+ "componente": "Toast",
+ "tag": "ds-pgt-toast",
+ "categoria": "Feedback",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-severidades.html",
+   "nome": "Severidades",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-toast-fixo.html",
+   "nome": "Toast fixo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-mltiplas-mensagens.html",
+   "nome": "Múltiplas mensagens",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-sem-boto-de-fechar.html",
+   "nome": "Sem botão de fechar",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-tempo-customizado.html",
+   "nome": "Tempo customizado",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

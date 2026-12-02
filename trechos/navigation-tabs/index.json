@@ -1,0 +1,37 @@
+{
+ "componente": "Tabs",
+ "tag": "ds-pgt-tabs",
+ "categoria": "Navigation",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-abas-bsicas.html",
+   "nome": "Abas básicas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-orientao-vertical.html",
+   "nome": "Orientação vertical",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-uma-aba-desabilitada.html",
+   "nome": "Uma aba desabilitada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-accordion-no-mobile.html",
+   "nome": "Accordion no mobile",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-tabs-no-mobile.html",
+   "nome": "Tabs no mobile",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

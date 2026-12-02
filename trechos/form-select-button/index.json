@@ -1,0 +1,32 @@
+{
+ "componente": "Select Button",
+ "tag": "ds-pgt-select-button",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-form-select-button--playground.png"
+  },
+  {
+   "arquivo": "02-selecao-multipla.html",
+   "nome": "Selecao Multipla",
+   "imagemEstadoAberto": "shots/components-form-select-button-exemplos--selecao-multipla.png"
+  },
+  {
+   "arquivo": "03-selecao-simples.html",
+   "nome": "Selecao Simples",
+   "imagemEstadoAberto": "shots/components-form-select-button-exemplos--selecao-simples.png"
+  },
+  {
+   "arquivo": "04-com-opcao-desabilitada.html",
+   "nome": "Com Opcao Desabilitada",
+   "imagemEstadoAberto": "shots/components-form-select-button-exemplos--com-opcao-desabilitada.png"
+  },
+  {
+   "arquivo": "05-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

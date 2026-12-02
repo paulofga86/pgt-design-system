@@ -1,0 +1,1186 @@
+{
+ "componentes": [
+  {
+   "slug": "controls-button",
+   "nome": "Button",
+   "categoria": "Controls",
+   "tag": "ds-pgt-button",
+   "variacoes": 12,
+   "nomesVariacoes": [
+    "Playground",
+    "Variantes",
+    "Com ícone",
+    "Botões circulares",
+    "Tamanho reduzido",
+    "Largura completa",
+    "Desabilitado",
+    "Hierarquia de ações",
+    "Botão de alternância",
+    "Controle expansível",
+    "Com routerLink (rota interna)",
+    "Com href (link externo)"
+   ],
+   "propriedades": [
+    "ariacontrols",
+    "arialabel",
+    "fragment",
+    "href",
+    "icon",
+    "label",
+    "routerlink",
+    "target",
+    "variant"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "controls-dropdown",
+   "nome": "Dropdown",
+   "categoria": "Controls",
+   "tag": "ds-pgt-dropdown",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Com grupos expansíveis",
+    "Grupo inicialmente aberto",
+    "Trigger somente com ícone",
+    "Alinhamento à esquerda",
+    "Comandos e eventos",
+    "Trigger customizado",
+    "Item customizado",
+    "Desabilitado",
+    "Muitos itens no rodapé (tabela com overflow)"
+   ],
+   "propriedades": [
+    "appendto",
+    "triggericon",
+    "triggerlabel",
+    "type"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "controls-menu-action",
+   "nome": "Menu Action",
+   "categoria": "Controls",
+   "tag": "ds-pgt-menu-action",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Todas as ações inline",
+    "Todas as ações no dropdown",
+    "Com descrição",
+    "Com grupo de ações",
+    "Grupo inicialmente aberto",
+    "Ações ocultas",
+    "Ação desabilitada",
+    "Grupo sem itens visíveis",
+    "Execução de comandos"
+   ],
+   "propriedades": [
+    "titleopcoes"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "data-display-accordion",
+   "nome": "Accordion",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-accordion",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Modo simples",
+    "Painel inicialmente aberto",
+    "Múltiplos painéis abertos",
+    "ActiveIndex simples",
+    "ActiveIndex múltiplo",
+    "Painel desabilitado",
+    "Painel sempre aberto",
+    "Conteúdo complexo",
+    "Navegação por teclado",
+    "Accordion aninhado"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-card",
+   "nome": "Card",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-card",
+   "variacoes": 9,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Com cabeçalho",
+    "Cabeçalho secundário",
+    "Com rodapé",
+    "Cabeçalho e rodapé",
+    "Rodapé secundário",
+    "Cabeçalho e rodapé secundários independentes",
+    "Lista de cards"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-card-function",
+   "nome": "Card Function",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-card-function",
+   "variacoes": 14,
+   "nomesVariacoes": [
+    "Playground",
+    "Ação única com botão",
+    "Card clicável",
+    "Múltiplas ações",
+    "Favorito",
+    "Não favoritado",
+    "Novo",
+    "Novo e favorito",
+    "Com imagem",
+    "Ação externa",
+    "Background primary",
+    "Background primary-only",
+    "Background secondary",
+    "Background secondary-only"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-collapse",
+   "nome": "Collapse",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-collapse",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Inicialmente aberto",
+    "Variação secundária",
+    "Desabilitado",
+    "Controle externo",
+    "Cabeçalho customizado",
+    "Conteúdo customizado",
+    "Templates customizados",
+    "Lista de seções"
+   ],
+   "propriedades": [
+    "title"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-export-menu",
+   "nome": "Export Menu",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-export-menu",
+   "variacoes": 6,
+   "nomesVariacoes": [
+    "Playground",
+    "Exportação básica",
+    "Estado de loading",
+    "Evento exported",
+    "Nome do arquivo",
+    "Formatos configuráveis"
+   ],
+   "propriedades": [
+    "nomearquivo"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "data-display-fieldset",
+   "nome": "Fieldset",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-fieldset",
+   "variacoes": 5,
+   "nomesVariacoes": [
+    "Playground",
+    "Básico",
+    "Colapsável",
+    "Inicialmente recolhido",
+    "Legenda customizada"
+   ],
+   "propriedades": [
+    "legend"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-json-viewer",
+   "nome": "JSON Viewer",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-json-viewer",
+   "variacoes": 9,
+   "nomesVariacoes": [
+    "Playground",
+    "Objeto complexo",
+    "Array de objetos",
+    "String JSON",
+    "Valores primitivos",
+    "Estrutura vazia",
+    "Array vazio",
+    "Ícones customizados",
+    "Estrutura profunda"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-legend",
+   "nome": "Legend",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-legend",
+   "variacoes": 6,
+   "nomesVariacoes": [
+    "Playground",
+    "Título padrão",
+    "Título customizado",
+    "Itens em linha",
+    "Texto longo em tela pequena",
+    "Sem itens (nada é exibido)"
+   ],
+   "propriedades": [
+    "direction",
+    "title"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-section",
+   "nome": "Section",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-section",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Seção simples",
+    "Com informação adicional (tooltip)",
+    "Com informação no rótulo (tooltip)",
+    "Com id personalizado",
+    "Sem título e sem rótulo",
+    "Com componentes dinâmicos",
+    "Colunas alinhadas (linhas com quantidades diferentes)",
+    "Número de colunas fixo (columns)",
+    "Item ocupando várias colunas (colSpan)"
+   ],
+   "propriedades": [
+    "class",
+    "id"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-table",
+   "nome": "Table",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-table",
+   "variacoes": 36,
+   "nomesVariacoes": [
+    "Playground",
+    "Basic",
+    "Local Pagination",
+    "Lazy Pagination",
+    "Local Sorting",
+    "Multiple Sorting",
+    "Local Filters",
+    "Initial Filters",
+    "Lazy Filters",
+    "Single Selection",
+    "Seleção única com radio button",
+    "Seleção única com linhas desabilitadas",
+    "Multiple Selection",
+    "Seleção múltipla com linhas desabilitadas",
+    "Multiple Selection With Actions",
+    "Selection With Inline Actions",
+    "Seleção globalmente desabilitada",
+    "Column Selector",
+    "Break Word",
+    "Desktop Large Table Scroll",
+    "Without Horizontal Scroll",
+    "Mobile Stack",
+    "Mobile Expandable Details",
+    "Mobile Selection",
+    "Mobile com linhas não selecionáveis",
+    "Loading",
+    "Loading Overlay",
+    "Empty",
+    "Without Title",
+    "Export File",
+    "Gridlines And Striped",
+    "Persistência de estado",
+    "Colspan e rowspan",
+    "Colspan e rowspan com seleção agrupada",
+    "Estilos condicionais por linha e célula",
+    "Estilos na coluna de seleção"
+   ],
+   "propriedades": [
+    "datakey",
+    "selectionmode"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-tag",
+   "nome": "Tag",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-tag",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Tipos",
+    "Densidades",
+    "Status",
+    "Cores",
+    "Removível",
+    "Sem ícone",
+    "Largura completa",
+    "Contadores",
+    "Ícones"
+   ],
+   "propriedades": [
+    "closelabel",
+    "color",
+    "density",
+    "icon",
+    "iconarialabel",
+    "label",
+    "statusicon",
+    "type",
+    "width"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "data-display-timeline",
+   "nome": "Timeline",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-timeline",
+   "variacoes": 5,
+   "nomesVariacoes": [
+    "Playground",
+    "Alternada",
+    "Horizontal",
+    "Templates customizados",
+    "Histórico de solicitação (cards)"
+   ],
+   "propriedades": [
+    "align",
+    "layout"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "feedback-loader",
+   "nome": "Loader",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-loader",
+   "variacoes": 4,
+   "nomesVariacoes": [
+    "Playground",
+    "Carregamento padrão",
+    "Mensagem customizada",
+    "Múltiplas operações simultâneas"
+   ],
+   "propriedades": [
+    "arialabel",
+    "message"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "feedback-message",
+   "nome": "Message",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-message",
+   "variacoes": 7,
+   "nomesVariacoes": [
+    "Playground",
+    "Severidades",
+    "Feedback",
+    "Mensagem fechável",
+    "Sem título",
+    "Conteúdo longo",
+    "Sucesso fechável"
+   ],
+   "propriedades": [
+    "closelabel",
+    "severity",
+    "title",
+    "type"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "feedback-progress-bar",
+   "nome": "Progress Bar",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-progress-bar",
+   "variacoes": 5,
+   "nomesVariacoes": [
+    "Playground",
+    "Percentuais",
+    "Progresso indeterminado",
+    "Valor oculto",
+    "Unidade personalizada"
+   ],
+   "propriedades": [
+    "arialabel",
+    "mode",
+    "unit"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "feedback-toast",
+   "nome": "Toast",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-toast",
+   "variacoes": 6,
+   "nomesVariacoes": [
+    "Playground",
+    "Severidades",
+    "Toast fixo",
+    "Múltiplas mensagens",
+    "Sem botão de fechar",
+    "Tempo customizado"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-button-clear-form",
+   "nome": "Button Clear Form",
+   "categoria": "Form",
+   "tag": "ds-pgt-button-clear-form",
+   "variacoes": 3,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Desabilitado"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-button-search",
+   "nome": "Button Search",
+   "categoria": "Form",
+   "tag": "ds-pgt-button-search",
+   "variacoes": 3,
+   "nomesVariacoes": [
+    "Playground",
+    "Uso básico",
+    "Desabilitado"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-calendar",
+   "nome": "Calendar",
+   "categoria": "Form",
+   "tag": "ds-pgt-calendar",
+   "variacoes": 17,
+   "nomesVariacoes": [
+    "Playground",
+    "Com erro",
+    "Obrigatório",
+    "Somente leitura",
+    "Desabilitado",
+    "Sem dropdown",
+    "Append to self",
+    "Com intervalo",
+    "Com horário",
+    "Com horário e segundos",
+    "Horário 12 horas (AM/PM)",
+    "Formato de exibição personalizado",
+    "Formato do valor personalizado",
+    "Somente mês e ano",
+    "Somente mês e ano com formato do valor",
+    "Valor como Date",
+    "Com passo de 15 minutos"
+   ],
+   "propriedades": [],
+   "temImagem": true
+  },
+  {
+   "slug": "form-checkbox",
+   "nome": "Checkbox",
+   "categoria": "Form",
+   "tag": "ds-pgt-checkbox",
+   "variacoes": 7,
+   "nomesVariacoes": [
+    "Playground",
+    "Indeterminado",
+    "Obrigatorio",
+    "Com Erro",
+    "Desabilitado",
+    "Passivo",
+    "Sem Label Visual"
+   ],
+   "propriedades": [
+    "class"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "form-file-upload",
+   "nome": "File Upload",
+   "categoria": "Form",
+   "tag": "ds-pgt-file-upload",
+   "variacoes": 12,
+   "nomesVariacoes": [
+    "Playground",
+    "Arquivo único",
+    "Múltiplos arquivos",
+    "Apenas imagens",
+    "Apenas PDF",
+    "Limite de tamanho",
+    "Campo obrigatório",
+    "Estado inválido",
+    "Desabilitado",
+    "Sem lista de arquivos",
+    "Sem botão remover",
+    "Sem validação"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-input-mask",
+   "nome": "Input Mask",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-mask",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Obrigatorio",
+    "Com Erro",
+    "Telefone",
+    "Codigo Alfanumerico",
+    "Valor Sem Mascara",
+    "Somente Leitura",
+    "Desabilitado",
+    "Sem Label Visual",
+    "Sem Mascara"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-input-number",
+   "nome": "Input Number",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-number",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Obrigatorio",
+    "Com Erro",
+    "Moeda",
+    "Percentual",
+    "Com Botoes",
+    "Somente Leitura",
+    "Desabilitado",
+    "Sem Agrupamento",
+    "Sem Label Visual"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-input-switch",
+   "nome": "Input Switch",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-switch",
+   "variacoes": 8,
+   "nomesVariacoes": [
+    "Playground",
+    "Ligado",
+    "Desligado",
+    "Obrigatorio",
+    "Com Erro",
+    "Somente Leitura",
+    "Desabilitado",
+    "Sem Label Visual"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-input-text",
+   "nome": "Input Text",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-text",
+   "variacoes": 14,
+   "nomesVariacoes": [
+    "Playground",
+    "Email",
+    "Senha",
+    "Busca",
+    "Telefone",
+    "URL",
+    "Obrigatório",
+    "Com erro",
+    "Obrigatório com erro",
+    "Somente leitura",
+    "Desabilitado",
+    "Sem label visível",
+    "Com limite de caracteres",
+    "Converter para maiúsculas"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-input-textarea",
+   "nome": "Input Textarea",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-textarea",
+   "variacoes": 15,
+   "nomesVariacoes": [
+    "Playground",
+    "Obrigatório",
+    "Com erro",
+    "Obrigatório com erro",
+    "Com limite de caracteres",
+    "Converter para maiúsculas",
+    "Sem contador de caracteres",
+    "Com redimensionamento automático",
+    "Somente leitura",
+    "Desabilitado",
+    "Sem label visível",
+    "Com mais linhas",
+    "Com autocomplete",
+    "Contador próximo do limite",
+    "Auto resize com conteúdo"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-radio-button",
+   "nome": "Radio Button",
+   "categoria": "Form",
+   "tag": "ds-pgt-radio-button",
+   "variacoes": 13,
+   "nomesVariacoes": [
+    "Playground",
+    "Obrigatório",
+    "Não permite desmarcar",
+    "Desabilitado",
+    "Com erro",
+    "Obrigatório com erro",
+    "Sem label visível",
+    "Valor numérico",
+    "Valor booleano",
+    "Grupo de opções",
+    "Grupo obrigatório",
+    "Grupo com opção desabilitada",
+    "Grupo com erro"
+   ],
+   "propriedades": [
+    "errormessage",
+    "label",
+    "name",
+    "value"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "form-search",
+   "nome": "Search",
+   "categoria": "Form",
+   "tag": "ds-pgt-search",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Busca sempre visível",
+    "Placeholder customizado",
+    "Sem debounce",
+    "Debounce de 500 ms",
+    "Poucas opções",
+    "Sem opções",
+    "Busca pelo conteúdo da descrição",
+    "Busca ignorando acentos",
+    "Seleção de opção",
+    "Muitas opções"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "form-select",
+   "nome": "Select",
+   "categoria": "Form",
+   "tag": "ds-pgt-select",
+   "variacoes": 19,
+   "nomesVariacoes": [
+    "Playground",
+    "Seleção simples",
+    "Com filtro",
+    "Com limpar seleção",
+    "Obrigatório",
+    "Desabilitado",
+    "Com erro",
+    "Sem label visível",
+    "Opção desabilitada",
+    "Seleção múltipla",
+    "Seleção múltipla com filtro",
+    "Seleção múltipla com chips",
+    "Seleção múltipla com limite",
+    "Seleção múltipla sem selecionar todos",
+    "Máximo de labels selecionadas",
+    "Objetos customizados",
+    "AppendTo self",
+    "Sem opções",
+    "Dentro de modal"
+   ],
+   "propriedades": [],
+   "temImagem": true
+  },
+  {
+   "slug": "form-select-button",
+   "nome": "Select Button",
+   "categoria": "Form",
+   "tag": "ds-pgt-select-button",
+   "variacoes": 5,
+   "nomesVariacoes": [
+    "Playground",
+    "Selecao Multipla",
+    "Selecao Simples",
+    "Com Opcao Desabilitada",
+    "Desabilitado"
+   ],
+   "propriedades": [
+    "arialabel",
+    "class",
+    "optiondisabled",
+    "optionlabel",
+    "optionvalue"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "foundations-icon",
+   "nome": "Icon",
+   "categoria": "Foundations",
+   "tag": "ds-pgt-icon",
+   "variacoes": 9,
+   "nomesVariacoes": [
+    "Playground",
+    "Tamanhos",
+    "Estilos",
+    "Cores",
+    "Largura Fixa",
+    "Animacao",
+    "Icone Semantico",
+    "Icone Decorativo Com Texto",
+    "Icones De Status"
+   ],
+   "propriedades": [
+    "arialabel",
+    "color",
+    "iconstyle",
+    "name",
+    "size"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "foundations-text",
+   "nome": "Text",
+   "categoria": "Foundations",
+   "tag": "ds-pgt-text",
+   "variacoes": 12,
+   "nomesVariacoes": [
+    "Playground",
+    "Hierarquia De Titulos",
+    "Variantes De Texto",
+    "Escala De Tamanhos",
+    "Pesos Tipograficos",
+    "Entrelinhas",
+    "Variante Visual Com Semantica Diferente",
+    "Tons",
+    "Caixa Alta",
+    "Codigo",
+    "Destaque",
+    "Texto Secundario"
+   ],
+   "propriedades": [
+    "element",
+    "lineheight",
+    "size",
+    "tone",
+    "variant",
+    "weight"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "layout-app-header",
+   "nome": "App Header",
+   "categoria": "Layout",
+   "tag": "ds-pgt-app-header",
+   "variacoes": 7,
+   "nomesVariacoes": [
+    "Playground",
+    "Usuário deslogado",
+    "Login Indisponível",
+    "Usuário logado",
+    "Sem busca",
+    "Busca Indisponível",
+    "Deslogado e sem busca"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "layout-footer",
+   "nome": "Footer",
+   "categoria": "Layout",
+   "tag": "ds-pgt-footer",
+   "variacoes": 2,
+   "nomesVariacoes": [
+    "Playground",
+    "Defeso eleitoral"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "layout-page-header",
+   "nome": "Page Header",
+   "categoria": "Layout",
+   "tag": "ds-pgt-page-header",
+   "variacoes": 14,
+   "nomesVariacoes": [
+    "Playground",
+    "Apenas título",
+    "Título como h2",
+    "Com subtítulos",
+    "Subtítulos com HTML",
+    "Com informação",
+    "Com alerta",
+    "Com alerta e informação",
+    "Com lista de mensagens",
+    "Sem Suzi",
+    "Suzi padrão",
+    "Suzi informação",
+    "Suzi alerta",
+    "Suzi erro"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "layout-page-redirect",
+   "nome": "Page Redirect",
+   "categoria": "Layout",
+   "tag": "ds-pgt-page-redirect",
+   "variacoes": 4,
+   "nomesVariacoes": [
+    "Playground",
+    "Acesso não autorizado",
+    "Sessão expirada",
+    "Recurso indisponível"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "layout-wizard",
+   "nome": "Wizard",
+   "categoria": "Layout",
+   "tag": "ds-pgt-wizard",
+   "variacoes": 5,
+   "nomesVariacoes": [
+    "Playground",
+    "Fluxo completo",
+    "Iniciando em etapa intermediária",
+    "Sem título das etapas",
+    "Fluxo com duas etapas"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "navigation-breadcrumbs",
+   "nome": "Breadcrumbs",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-breadcrumbs",
+   "variacoes": 8,
+   "nomesVariacoes": [
+    "Playground",
+    "Navegação básica",
+    "Navegação profunda",
+    "Com ícones",
+    "Com link externo",
+    "Com ação",
+    "Labels longas",
+    "Home PGT como texto na aplicação"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "navigation-button-back-page",
+   "nome": "Button Back Page",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-button-back-page",
+   "variacoes": 1,
+   "nomesVariacoes": [
+    "Playground"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "navigation-button-back-to-top",
+   "nome": "Button Back To Top",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-button-back-to-top",
+   "variacoes": 1,
+   "nomesVariacoes": [
+    "Playground"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "navigation-paginator",
+   "nome": "Paginator",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-paginator",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Paginacao Basica",
+    "Muitas Paginas",
+    "Ultima Pagina Incompleta",
+    "Sem Resultados",
+    "Desabilitado",
+    "Sem Links De Pagina",
+    "Sem Seletor De Quantidade",
+    "Sem Primeira E Ultima Pagina",
+    "Relatorio Customizado",
+    "Compacto"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "navigation-tabs",
+   "nome": "Tabs",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-tabs",
+   "variacoes": 6,
+   "nomesVariacoes": [
+    "Playground",
+    "Abas básicas",
+    "Orientação vertical",
+    "Uma aba desabilitada",
+    "Accordion no mobile",
+    "Tabs no mobile"
+   ],
+   "propriedades": [
+    "value"
+   ],
+   "temImagem": false
+  },
+  {
+   "slug": "overlay-confirm-dialog",
+   "nome": "Confirm Dialog",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-confirm-dialog",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Confirmacao Padrao",
+    "Excluir Registro",
+    "Salvar Alteracoes",
+    "Apenas Confirmacao",
+    "Apenas Cancelamento",
+    "Sem Botao Fechar",
+    "Sem Fechamento Por Escape",
+    "Fechamento Pelo Backdrop",
+    "Largura Customizada"
+   ],
+   "propriedades": [],
+   "temImagem": true
+  },
+  {
+   "slug": "overlay-modal",
+   "nome": "Modal",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-modal",
+   "variacoes": 12,
+   "nomesVariacoes": [
+    "Playground",
+    "Modal Padrao",
+    "Sem Botao Fechar",
+    "Fechamento Pelo Backdrop",
+    "Sem Fechamento Por Escape",
+    "Maximizable",
+    "Inicialmente Maximizado",
+    "Largura Pequena",
+    "Largura Grande",
+    "Com Formulario",
+    "Conteudo Longo",
+    "Alternancia Entre Modais"
+   ],
+   "propriedades": [
+    "header",
+    "width"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "overlay-popover",
+   "nome": "Popover",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-popover",
+   "variacoes": 11,
+   "nomesVariacoes": [
+    "Playground",
+    "Posição automática",
+    "Posição superior",
+    "Posição inferior",
+    "Posição à esquerda",
+    "Posição à direita",
+    "Menu de ações",
+    "Com conteúdo interativo",
+    "Largura customizada",
+    "Offset customizado",
+    "Sem foco automático"
+   ],
+   "propriedades": [
+    "arialabel",
+    "position",
+    "role"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "overlay-tooltip",
+   "nome": "Tooltip",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-tooltip-story",
+   "variacoes": 14,
+   "nomesVariacoes": [
+    "Playground",
+    "Posição superior",
+    "Posição inferior",
+    "Posição à esquerda",
+    "Posição à direita",
+    "Cor personalizada",
+    "Todas as posições",
+    "Com delay",
+    "Desabilitado",
+    "Texto longo",
+    "Em link",
+    "Em botão de ícone",
+    "Com aria-describedby existente",
+    "Texto simples e HTML sanitizado"
+   ],
+   "propriedades": [],
+   "temImagem": true
+  },
+  {
+   "slug": "patterns-button-group",
+   "nome": "Button Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-button-group",
+   "variacoes": 1,
+   "nomesVariacoes": [
+    "Playground"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "patterns-card-function-group",
+   "nome": "Card Function Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-card-function-group",
+   "variacoes": 10,
+   "nomesVariacoes": [
+    "Playground",
+    "Background primary",
+    "Background primary only",
+    "Background secondary",
+    "Background secondary only",
+    "Com favoritos",
+    "Título H3",
+    "Card único",
+    "Muitos cards",
+    "Sem cards"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "patterns-modal-actions",
+   "nome": "Modal Actions",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-modal-actions",
+   "variacoes": 7,
+   "nomesVariacoes": [
+    "Playground",
+    "Somente fechar",
+    "Ação sem fechar o modal",
+    "Três ações",
+    "Ação desabilitada",
+    "Modal largo",
+    "Sem ações no rodapé"
+   ],
+   "propriedades": [
+    "header",
+    "primarybuttonicon",
+    "primarybuttonlabel",
+    "secondarybuttonicon",
+    "secondarybuttonlabel",
+    "tertiarybuttonlabel",
+    "width"
+   ],
+   "temImagem": true
+  },
+  {
+   "slug": "patterns-section-details-deprecated",
+   "nome": "Section Details (Deprecated)",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-section-details",
+   "variacoes": 1,
+   "nomesVariacoes": [
+    "Playground"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  },
+  {
+   "slug": "patterns-section-group",
+   "nome": "Section Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-section-group",
+   "variacoes": 8,
+   "nomesVariacoes": [
+    "Playground",
+    "Painel único",
+    "Múltiplos painéis",
+    "Um painel por vez",
+    "Painel não recolhível",
+    "Com informação adicional (tooltip)",
+    "Com componentes dinâmicos",
+    "Título da seção e rótulo do item opcionais"
+   ],
+   "propriedades": [],
+   "temImagem": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "componente": "Button Back Page",
+ "tag": "ds-pgt-button-back-page",
+ "categoria": "Navigation",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

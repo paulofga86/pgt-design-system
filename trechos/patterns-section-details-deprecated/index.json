@@ -1,0 +1,12 @@
+{
+ "componente": "Section Details (Deprecated)",
+ "tag": "ds-pgt-section-details",
+ "categoria": "Patterns",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

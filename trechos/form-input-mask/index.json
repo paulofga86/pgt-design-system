@@ -1,0 +1,57 @@
+{
+ "componente": "Input Mask",
+ "tag": "ds-pgt-input-mask",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-obrigatorio.html",
+   "nome": "Obrigatorio",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-erro.html",
+   "nome": "Com Erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-telefone.html",
+   "nome": "Telefone",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-codigo-alfanumerico.html",
+   "nome": "Codigo Alfanumerico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-valor-sem-mascara.html",
+   "nome": "Valor Sem Mascara",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-somente-leitura.html",
+   "nome": "Somente Leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-sem-label-visual.html",
+   "nome": "Sem Label Visual",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-sem-mascara.html",
+   "nome": "Sem Mascara",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

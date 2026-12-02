@@ -1,0 +1,47 @@
+{
+ "componente": "Breadcrumbs",
+ "tag": "ds-pgt-breadcrumbs",
+ "categoria": "Navigation",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-navegao-bsica.html",
+   "nome": "Navegação básica",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-navegao-profunda.html",
+   "nome": "Navegação profunda",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-com-cones.html",
+   "nome": "Com ícones",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-link-externo.html",
+   "nome": "Com link externo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-com-ao.html",
+   "nome": "Com ação",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-labels-longas.html",
+   "nome": "Labels longas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-home-pgt-como-texto-na-aplicao.html",
+   "nome": "Home PGT como texto na aplicação",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

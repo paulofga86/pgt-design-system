@@ -1,0 +1,77 @@
+{
+ "componente": "Card Function",
+ "tag": "ds-pgt-card-function",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-ao-nica-com-boto.html",
+   "nome": "Ação única com botão",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-card-clicvel.html",
+   "nome": "Card clicável",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-mltiplas-aes.html",
+   "nome": "Múltiplas ações",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-favorito.html",
+   "nome": "Favorito",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-no-favoritado.html",
+   "nome": "Não favoritado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-novo.html",
+   "nome": "Novo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-novo-e-favorito.html",
+   "nome": "Novo e favorito",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-com-imagem.html",
+   "nome": "Com imagem",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-ao-externa.html",
+   "nome": "Ação externa",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-background-primary.html",
+   "nome": "Background primary",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-background-primary-only.html",
+   "nome": "Background primary-only",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-background-secondary.html",
+   "nome": "Background secondary",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "14-background-secondary-only.html",
+   "nome": "Background secondary-only",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

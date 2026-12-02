@@ -1,0 +1,77 @@
+{
+ "componente": "Input Text",
+ "tag": "ds-pgt-input-text",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-email.html",
+   "nome": "Email",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-senha.html",
+   "nome": "Senha",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-busca.html",
+   "nome": "Busca",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-telefone.html",
+   "nome": "Telefone",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-url.html",
+   "nome": "URL",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-obrigatrio.html",
+   "nome": "Obrigatório",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-com-erro.html",
+   "nome": "Com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-obrigatrio-com-erro.html",
+   "nome": "Obrigatório com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-somente-leitura.html",
+   "nome": "Somente leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-sem-label-visvel.html",
+   "nome": "Sem label visível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-com-limite-de-caracteres.html",
+   "nome": "Com limite de caracteres",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "14-converter-para-maisculas.html",
+   "nome": "Converter para maiúsculas",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

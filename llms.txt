@@ -1,0 +1,21 @@
+# DS PGT — Design System
+
+> Design system oficial da Procuradoria-Geral do Trabalho, construído sobre o Design System do gov.br (Angular 18, PrimeFlex, Font Awesome, fonte Rawline). 54 componentes com prefixo `ds-pgt-`, 488 exemplos renderizados e 190 variáveis de estilo. Interface em português do Brasil, azul institucional #1351b4.
+
+## Para implementar
+
+- [Guia para IA](https://paulofga86.github.io/pgt-design-system/pgt-ds.md): regras, fundamentos, lista completa de componentes e checagem final. Leia primeiro.
+- [tokens.json](https://paulofga86.github.io/pgt-design-system/tokens.json): as 190 variáveis de estilo com valor e grupo.
+- [componentes.json](https://paulofga86.github.io/pgt-design-system/componentes.json): os 54 componentes com categoria, tag, propriedades e nomes das variações.
+- [analise.json](https://paulofga86.github.io/pgt-design-system/dados/analise.json): estados e acessibilidade observados em cada componente.
+- [Trechos de código](https://paulofga86.github.io/pgt-design-system/trechos/): cada exemplo como arquivo HTML solto, em `trechos/<componente>/`.
+- [Folhas de estilo](https://paulofga86.github.io/pgt-design-system/ds/): as cinco camadas de CSS, as fontes e os ícones, como vieram do catálogo oficial.
+
+## Base
+
+- Design System do gov.br: https://www.gov.br/ds/ (os componentes `br-*` e as variáveis vêm de lá)
+
+## Documentação
+
+- [Site](https://paulofga86.github.io/pgt-design-system/): fundamentos, componentes e catálogo completo.
+- [O que falta](https://paulofga86.github.io/pgt-design-system/FALTANDO.md): lacunas contra o gov.br e dentro do próprio sistema.

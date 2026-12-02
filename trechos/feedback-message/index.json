@@ -1,0 +1,42 @@
+{
+ "componente": "Message",
+ "tag": "ds-pgt-message",
+ "categoria": "Feedback",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-severidades.html",
+   "nome": "Severidades",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-feedback.html",
+   "nome": "Feedback",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-mensagem-fechvel.html",
+   "nome": "Mensagem fechável",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-sem-ttulo.html",
+   "nome": "Sem título",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-contedo-longo.html",
+   "nome": "Conteúdo longo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sucesso-fechvel.html",
+   "nome": "Sucesso fechável",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

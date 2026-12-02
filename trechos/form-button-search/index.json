@@ -1,0 +1,22 @@
+{
+ "componente": "Button Search",
+ "tag": "ds-pgt-button-search",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-uso-bsico.html",
+   "nome": "Uso básico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

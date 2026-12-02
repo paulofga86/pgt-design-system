@@ -1,0 +1,32 @@
+{
+ "componente": "Wizard",
+ "tag": "ds-pgt-wizard",
+ "categoria": "Layout",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-fluxo-completo.html",
+   "nome": "Fluxo completo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-iniciando-em-etapa-intermediria.html",
+   "nome": "Iniciando em etapa intermediária",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-sem-ttulo-das-etapas.html",
+   "nome": "Sem título das etapas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-fluxo-com-duas-etapas.html",
+   "nome": "Fluxo com duas etapas",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

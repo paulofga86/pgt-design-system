@@ -1,0 +1,62 @@
+{
+ "componente": "Paginator",
+ "tag": "ds-pgt-paginator",
+ "categoria": "Navigation",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-paginacao-basica.html",
+   "nome": "Paginacao Basica",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-muitas-paginas.html",
+   "nome": "Muitas Paginas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-ultima-pagina-incompleta.html",
+   "nome": "Ultima Pagina Incompleta",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-sem-resultados.html",
+   "nome": "Sem Resultados",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sem-links-de-pagina.html",
+   "nome": "Sem Links De Pagina",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-sem-seletor-de-quantidade.html",
+   "nome": "Sem Seletor De Quantidade",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-sem-primeira-e-ultima-pagina.html",
+   "nome": "Sem Primeira E Ultima Pagina",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-relatorio-customizado.html",
+   "nome": "Relatorio Customizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-compacto.html",
+   "nome": "Compacto",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

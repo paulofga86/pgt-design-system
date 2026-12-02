@@ -1,0 +1,92 @@
+{
+ "componente": "Calendar",
+ "tag": "ds-pgt-calendar",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-form-calendar--playground.png"
+  },
+  {
+   "arquivo": "02-com-erro.html",
+   "nome": "Com erro",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--com-erro.png"
+  },
+  {
+   "arquivo": "03-obrigatrio.html",
+   "nome": "Obrigatório",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--obrigatorio.png"
+  },
+  {
+   "arquivo": "04-somente-leitura.html",
+   "nome": "Somente leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-sem-dropdown.html",
+   "nome": "Sem dropdown",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-append-to-self.html",
+   "nome": "Append to self",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--append-to-self.png"
+  },
+  {
+   "arquivo": "08-com-intervalo.html",
+   "nome": "Com intervalo",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--com-intervalo.png"
+  },
+  {
+   "arquivo": "09-com-horrio.html",
+   "nome": "Com horário",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--com-horario.png"
+  },
+  {
+   "arquivo": "10-com-horrio-e-segundos.html",
+   "nome": "Com horário e segundos",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--com-horario-e-segundos.png"
+  },
+  {
+   "arquivo": "11-horrio-12-horas-am-pm.html",
+   "nome": "Horário 12 horas (AM/PM)",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--horario-12-horas.png"
+  },
+  {
+   "arquivo": "12-formato-de-exibio-personalizado.html",
+   "nome": "Formato de exibição personalizado",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--formato-de-exibicao-personalizado.png"
+  },
+  {
+   "arquivo": "13-formato-do-valor-personalizado.html",
+   "nome": "Formato do valor personalizado",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--formato-do-valor-personalizado.png"
+  },
+  {
+   "arquivo": "14-somente-ms-e-ano.html",
+   "nome": "Somente mês e ano",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--somente-mes-e-ano.png"
+  },
+  {
+   "arquivo": "15-somente-ms-e-ano-com-formato-do-valor.html",
+   "nome": "Somente mês e ano com formato do valor",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--somente-mes-e-ano-com-formato-do-valor.png"
+  },
+  {
+   "arquivo": "16-valor-como-date.html",
+   "nome": "Valor como Date",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--valor-como-date.png"
+  },
+  {
+   "arquivo": "17-com-passo-de-15-minutos.html",
+   "nome": "Com passo de 15 minutos",
+   "imagemEstadoAberto": "shots/components-form-calendar-exemplos--com-passo-de-minutos.png"
+  }
+ ]
+}

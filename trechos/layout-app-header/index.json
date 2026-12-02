@@ -1,0 +1,42 @@
+{
+ "componente": "App Header",
+ "tag": "ds-pgt-app-header",
+ "categoria": "Layout",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-usurio-deslogado.html",
+   "nome": "Usuário deslogado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-login-indisponvel.html",
+   "nome": "Login Indisponível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-usurio-logado.html",
+   "nome": "Usuário logado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-sem-busca.html",
+   "nome": "Sem busca",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-busca-indisponvel.html",
+   "nome": "Busca Indisponível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-deslogado-e-sem-busca.html",
+   "nome": "Deslogado e sem busca",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

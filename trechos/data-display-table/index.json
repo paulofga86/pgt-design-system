@@ -1,0 +1,187 @@
+{
+ "componente": "Table",
+ "tag": "ds-pgt-table",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-basic.html",
+   "nome": "Basic",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-local-pagination.html",
+   "nome": "Local Pagination",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-lazy-pagination.html",
+   "nome": "Lazy Pagination",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-local-sorting.html",
+   "nome": "Local Sorting",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-multiple-sorting.html",
+   "nome": "Multiple Sorting",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-local-filters.html",
+   "nome": "Local Filters",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-initial-filters.html",
+   "nome": "Initial Filters",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-lazy-filters.html",
+   "nome": "Lazy Filters",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-single-selection.html",
+   "nome": "Single Selection",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-seleo-nica-com-radio-button.html",
+   "nome": "Seleção única com radio button",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-seleo-nica-com-linhas-desabilitadas.html",
+   "nome": "Seleção única com linhas desabilitadas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-multiple-selection.html",
+   "nome": "Multiple Selection",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "14-seleo-mltipla-com-linhas-desabilitadas.html",
+   "nome": "Seleção múltipla com linhas desabilitadas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "15-multiple-selection-with-actions.html",
+   "nome": "Multiple Selection With Actions",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "16-selection-with-inline-actions.html",
+   "nome": "Selection With Inline Actions",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "17-seleo-globalmente-desabilitada.html",
+   "nome": "Seleção globalmente desabilitada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "18-column-selector.html",
+   "nome": "Column Selector",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "19-break-word.html",
+   "nome": "Break Word",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "20-desktop-large-table-scroll.html",
+   "nome": "Desktop Large Table Scroll",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "21-without-horizontal-scroll.html",
+   "nome": "Without Horizontal Scroll",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "22-mobile-stack.html",
+   "nome": "Mobile Stack",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "23-mobile-expandable-details.html",
+   "nome": "Mobile Expandable Details",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "24-mobile-selection.html",
+   "nome": "Mobile Selection",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "25-mobile-com-linhas-no-selecionveis.html",
+   "nome": "Mobile com linhas não selecionáveis",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "26-loading.html",
+   "nome": "Loading",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "27-loading-overlay.html",
+   "nome": "Loading Overlay",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "28-empty.html",
+   "nome": "Empty",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "29-without-title.html",
+   "nome": "Without Title",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "30-export-file.html",
+   "nome": "Export File",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "31-gridlines-and-striped.html",
+   "nome": "Gridlines And Striped",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "32-persistncia-de-estado.html",
+   "nome": "Persistência de estado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "33-colspan-e-rowspan.html",
+   "nome": "Colspan e rowspan",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "34-colspan-e-rowspan-com-seleo-agrupada.html",
+   "nome": "Colspan e rowspan com seleção agrupada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "35-estilos-condicionais-por-linha-e-clula.html",
+   "nome": "Estilos condicionais por linha e célula",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "36-estilos-na-coluna-de-seleo.html",
+   "nome": "Estilos na coluna de seleção",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

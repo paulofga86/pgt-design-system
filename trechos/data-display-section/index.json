@@ -1,0 +1,57 @@
+{
+ "componente": "Section",
+ "tag": "ds-pgt-section",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-seo-simples.html",
+   "nome": "Seção simples",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-informao-adicional-tooltip.html",
+   "nome": "Com informação adicional (tooltip)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-com-informao-no-rtulo-tooltip.html",
+   "nome": "Com informação no rótulo (tooltip)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-id-personalizado.html",
+   "nome": "Com id personalizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-sem-ttulo-e-sem-rtulo.html",
+   "nome": "Sem título e sem rótulo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-com-componentes-dinmicos.html",
+   "nome": "Com componentes dinâmicos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-colunas-alinhadas-linhas-com-quantidades-diferentes.html",
+   "nome": "Colunas alinhadas (linhas com quantidades diferentes)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-nmero-de-colunas-fixo-columns.html",
+   "nome": "Número de colunas fixo (columns)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-item-ocupando-vrias-colunas-colspan.html",
+   "nome": "Item ocupando várias colunas (colSpan)",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

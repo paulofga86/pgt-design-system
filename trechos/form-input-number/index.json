@@ -1,0 +1,57 @@
+{
+ "componente": "Input Number",
+ "tag": "ds-pgt-input-number",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-obrigatorio.html",
+   "nome": "Obrigatorio",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-erro.html",
+   "nome": "Com Erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-moeda.html",
+   "nome": "Moeda",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-percentual.html",
+   "nome": "Percentual",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-com-botoes.html",
+   "nome": "Com Botoes",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-somente-leitura.html",
+   "nome": "Somente Leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-sem-agrupamento.html",
+   "nome": "Sem Agrupamento",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-sem-label-visual.html",
+   "nome": "Sem Label Visual",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

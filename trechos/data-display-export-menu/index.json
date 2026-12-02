@@ -1,0 +1,37 @@
+{
+ "componente": "Export Menu",
+ "tag": "ds-pgt-export-menu",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu--playground.png"
+  },
+  {
+   "arquivo": "02-exportao-bsica.html",
+   "nome": "Exportação básica",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu-exemplos--exportacao-basica.png"
+  },
+  {
+   "arquivo": "03-estado-de-loading.html",
+   "nome": "Estado de loading",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu-exemplos--estado-de-loading.png"
+  },
+  {
+   "arquivo": "04-evento-exported.html",
+   "nome": "Evento exported",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu-exemplos--evento-exported.png"
+  },
+  {
+   "arquivo": "05-nome-do-arquivo.html",
+   "nome": "Nome do arquivo",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu-exemplos--nome-do-arquivo.png"
+  },
+  {
+   "arquivo": "06-formatos-configurveis.html",
+   "nome": "Formatos configuráveis",
+   "imagemEstadoAberto": "shots/components-data-display-export-menu-exemplos--formatos-configuraveis.png"
+  }
+ ]
+}

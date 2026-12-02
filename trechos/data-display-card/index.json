@@ -1,0 +1,52 @@
+{
+ "componente": "Card",
+ "tag": "ds-pgt-card",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-uso-bsico.html",
+   "nome": "Uso básico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-cabealho.html",
+   "nome": "Com cabeçalho",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-cabealho-secundrio.html",
+   "nome": "Cabeçalho secundário",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-rodap.html",
+   "nome": "Com rodapé",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-cabealho-e-rodap.html",
+   "nome": "Cabeçalho e rodapé",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-rodap-secundrio.html",
+   "nome": "Rodapé secundário",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-cabealho-e-rodap-secundrios-independentes.html",
+   "nome": "Cabeçalho e rodapé secundários independentes",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-lista-de-cards.html",
+   "nome": "Lista de cards",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

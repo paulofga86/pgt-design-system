@@ -1,0 +1,62 @@
+{
+ "componente": "Menu Action",
+ "tag": "ds-pgt-menu-action",
+ "categoria": "Controls",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-controls-menu-action--playground.png"
+  },
+  {
+   "arquivo": "02-uso-bsico.html",
+   "nome": "Uso básico",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--uso-basico.png"
+  },
+  {
+   "arquivo": "03-todas-as-aes-inline.html",
+   "nome": "Todas as ações inline",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--todas-inline.png"
+  },
+  {
+   "arquivo": "04-todas-as-aes-no-dropdown.html",
+   "nome": "Todas as ações no dropdown",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--todas-no-dropdown.png"
+  },
+  {
+   "arquivo": "05-com-descrio.html",
+   "nome": "Com descrição",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--com-descricao.png"
+  },
+  {
+   "arquivo": "06-com-grupo-de-aes.html",
+   "nome": "Com grupo de ações",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--com-grupo.png"
+  },
+  {
+   "arquivo": "07-grupo-inicialmente-aberto.html",
+   "nome": "Grupo inicialmente aberto",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--grupo-inicialmente-aberto.png"
+  },
+  {
+   "arquivo": "08-aes-ocultas.html",
+   "nome": "Ações ocultas",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--acoes-ocultas.png"
+  },
+  {
+   "arquivo": "09-ao-desabilitada.html",
+   "nome": "Ação desabilitada",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--acao-desabilitada.png"
+  },
+  {
+   "arquivo": "10-grupo-sem-itens-visveis.html",
+   "nome": "Grupo sem itens visíveis",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--grupo-sem-itens-visiveis.png"
+  },
+  {
+   "arquivo": "11-execuo-de-comandos.html",
+   "nome": "Execução de comandos",
+   "imagemEstadoAberto": "shots/components-controls-menu-action-exemplos--comandos.png"
+  }
+ ]
+}

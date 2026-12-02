@@ -1,0 +1,52 @@
+{
+ "componente": "Icon",
+ "tag": "ds-pgt-icon",
+ "categoria": "Foundations",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-tamanhos.html",
+   "nome": "Tamanhos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-estilos.html",
+   "nome": "Estilos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-cores.html",
+   "nome": "Cores",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-largura-fixa.html",
+   "nome": "Largura Fixa",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-animacao.html",
+   "nome": "Animacao",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-icone-semantico.html",
+   "nome": "Icone Semantico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-icone-decorativo-com-texto.html",
+   "nome": "Icone Decorativo Com Texto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-icones-de-status.html",
+   "nome": "Icones De Status",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

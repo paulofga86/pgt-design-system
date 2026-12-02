@@ -1,0 +1,12 @@
+{
+ "componente": "Button Group",
+ "tag": "ds-pgt-button-group",
+ "categoria": "Patterns",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "componente": "Timeline",
+ "tag": "ds-pgt-timeline",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-alternada.html",
+   "nome": "Alternada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-horizontal.html",
+   "nome": "Horizontal",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-templates-customizados.html",
+   "nome": "Templates customizados",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-histrico-de-solicitao-cards.html",
+   "nome": "Histórico de solicitação (cards)",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

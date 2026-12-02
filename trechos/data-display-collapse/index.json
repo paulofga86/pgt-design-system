@@ -1,0 +1,57 @@
+{
+ "componente": "Collapse",
+ "tag": "ds-pgt-collapse",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-uso-bsico.html",
+   "nome": "Uso básico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-inicialmente-aberto.html",
+   "nome": "Inicialmente aberto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-variao-secundria.html",
+   "nome": "Variação secundária",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-controle-externo.html",
+   "nome": "Controle externo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-cabealho-customizado.html",
+   "nome": "Cabeçalho customizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-contedo-customizado.html",
+   "nome": "Conteúdo customizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-templates-customizados.html",
+   "nome": "Templates customizados",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-lista-de-sees.html",
+   "nome": "Lista de seções",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

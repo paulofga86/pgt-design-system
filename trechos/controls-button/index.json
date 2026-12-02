@@ -1,0 +1,67 @@
+{
+ "componente": "Button",
+ "tag": "ds-pgt-button",
+ "categoria": "Controls",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-variantes.html",
+   "nome": "Variantes",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-com-cone.html",
+   "nome": "Com ícone",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-botes-circulares.html",
+   "nome": "Botões circulares",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-tamanho-reduzido.html",
+   "nome": "Tamanho reduzido",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-largura-completa.html",
+   "nome": "Largura completa",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-hierarquia-de-aes.html",
+   "nome": "Hierarquia de ações",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-boto-de-alternncia.html",
+   "nome": "Botão de alternância",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-controle-expansvel.html",
+   "nome": "Controle expansível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-com-routerlink-rota-interna.html",
+   "nome": "Com routerLink (rota interna)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-com-href-link-externo.html",
+   "nome": "Com href (link externo)",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

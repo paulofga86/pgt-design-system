@@ -1,0 +1,72 @@
+{
+ "componente": "Radio Button",
+ "tag": "ds-pgt-radio-button",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-obrigatrio.html",
+   "nome": "Obrigatório",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-no-permite-desmarcar.html",
+   "nome": "Não permite desmarcar",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-erro.html",
+   "nome": "Com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-obrigatrio-com-erro.html",
+   "nome": "Obrigatório com erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sem-label-visvel.html",
+   "nome": "Sem label visível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-valor-numrico.html",
+   "nome": "Valor numérico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-valor-booleano.html",
+   "nome": "Valor booleano",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-grupo-de-opes.html",
+   "nome": "Grupo de opções",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-grupo-obrigatrio.html",
+   "nome": "Grupo obrigatório",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-grupo-com-opo-desabilitada.html",
+   "nome": "Grupo com opção desabilitada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "13-grupo-com-erro.html",
+   "nome": "Grupo com erro",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

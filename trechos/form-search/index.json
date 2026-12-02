@@ -1,0 +1,62 @@
+{
+ "componente": "Search",
+ "tag": "ds-pgt-search",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-busca-sempre-visvel.html",
+   "nome": "Busca sempre visível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-placeholder-customizado.html",
+   "nome": "Placeholder customizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-sem-debounce.html",
+   "nome": "Sem debounce",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-debounce-de-500-ms.html",
+   "nome": "Debounce de 500 ms",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-poucas-opes.html",
+   "nome": "Poucas opções",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sem-opes.html",
+   "nome": "Sem opções",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-busca-pelo-contedo-da-descrio.html",
+   "nome": "Busca pelo conteúdo da descrição",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-busca-ignorando-acentos.html",
+   "nome": "Busca ignorando acentos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-seleo-de-opo.html",
+   "nome": "Seleção de opção",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-muitas-opes.html",
+   "nome": "Muitas opções",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

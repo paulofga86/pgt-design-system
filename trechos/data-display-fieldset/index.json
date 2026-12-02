@@ -1,0 +1,32 @@
+{
+ "componente": "Fieldset",
+ "tag": "ds-pgt-fieldset",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-bsico.html",
+   "nome": "Básico",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-colapsvel.html",
+   "nome": "Colapsável",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-inicialmente-recolhido.html",
+   "nome": "Inicialmente recolhido",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-legenda-customizada.html",
+   "nome": "Legenda customizada",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

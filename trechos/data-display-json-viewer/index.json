@@ -1,0 +1,52 @@
+{
+ "componente": "JSON Viewer",
+ "tag": "ds-pgt-json-viewer",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-objeto-complexo.html",
+   "nome": "Objeto complexo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-array-de-objetos.html",
+   "nome": "Array de objetos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-string-json.html",
+   "nome": "String JSON",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-valores-primitivos.html",
+   "nome": "Valores primitivos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-estrutura-vazia.html",
+   "nome": "Estrutura vazia",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-array-vazio.html",
+   "nome": "Array vazio",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-cones-customizados.html",
+   "nome": "Ícones customizados",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-estrutura-profunda.html",
+   "nome": "Estrutura profunda",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

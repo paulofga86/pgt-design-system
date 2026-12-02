@@ -1,0 +1,77 @@
+{
+ "componente": "Tooltip",
+ "tag": "ds-pgt-tooltip-story",
+ "categoria": "Overlay",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip--playground.png"
+  },
+  {
+   "arquivo": "02-posio-superior.html",
+   "nome": "Posição superior",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--posicao-superior.png"
+  },
+  {
+   "arquivo": "03-posio-inferior.html",
+   "nome": "Posição inferior",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--posicao-inferior.png"
+  },
+  {
+   "arquivo": "04-posio-esquerda.html",
+   "nome": "Posição à esquerda",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--posicao-esquerda.png"
+  },
+  {
+   "arquivo": "05-posio-direita.html",
+   "nome": "Posição à direita",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--posicao-direita.png"
+  },
+  {
+   "arquivo": "06-cor-personalizada.html",
+   "nome": "Cor personalizada",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--core-personalizada.png"
+  },
+  {
+   "arquivo": "07-todas-as-posies.html",
+   "nome": "Todas as posições",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--todas-as-posicoes.png"
+  },
+  {
+   "arquivo": "08-com-delay.html",
+   "nome": "Com delay",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--com-delay.png"
+  },
+  {
+   "arquivo": "09-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--desabilitado.png"
+  },
+  {
+   "arquivo": "10-texto-longo.html",
+   "nome": "Texto longo",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--texto-longo.png"
+  },
+  {
+   "arquivo": "11-em-link.html",
+   "nome": "Em link",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--em-link.png"
+  },
+  {
+   "arquivo": "12-em-boto-de-cone.html",
+   "nome": "Em botão de ícone",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--em-botao-de-icone.png"
+  },
+  {
+   "arquivo": "13-com-aria-describedby-existente.html",
+   "nome": "Com aria-describedby existente",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--com-descricao-existente.png"
+  },
+  {
+   "arquivo": "14-texto-simples-e-html-sanitizado.html",
+   "nome": "Texto simples e HTML sanitizado",
+   "imagemEstadoAberto": "shots/components-overlay-tooltip-exemplos--texto-ehtml-sanitizado.png"
+  }
+ ]
+}

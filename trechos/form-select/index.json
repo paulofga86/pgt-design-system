@@ -1,0 +1,102 @@
+{
+ "componente": "Select",
+ "tag": "ds-pgt-select",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-form-select--playground.png"
+  },
+  {
+   "arquivo": "02-seleo-simples.html",
+   "nome": "Seleção simples",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-simples.png"
+  },
+  {
+   "arquivo": "03-com-filtro.html",
+   "nome": "Com filtro",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--com-filtro.png"
+  },
+  {
+   "arquivo": "04-com-limpar-seleo.html",
+   "nome": "Com limpar seleção",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--com-limpar-selecao.png"
+  },
+  {
+   "arquivo": "05-obrigatrio.html",
+   "nome": "Obrigatório",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--obrigatorio.png"
+  },
+  {
+   "arquivo": "06-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-com-erro.html",
+   "nome": "Com erro",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--com-erro.png"
+  },
+  {
+   "arquivo": "08-sem-label-visvel.html",
+   "nome": "Sem label visível",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--sem-label-visivel.png"
+  },
+  {
+   "arquivo": "09-opo-desabilitada.html",
+   "nome": "Opção desabilitada",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--opcao-desabilitada.png"
+  },
+  {
+   "arquivo": "10-seleo-mltipla.html",
+   "nome": "Seleção múltipla",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-multipla.png"
+  },
+  {
+   "arquivo": "11-seleo-mltipla-com-filtro.html",
+   "nome": "Seleção múltipla com filtro",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-multipla-com-filtro.png"
+  },
+  {
+   "arquivo": "12-seleo-mltipla-com-chips.html",
+   "nome": "Seleção múltipla com chips",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-multipla-com-chips.png"
+  },
+  {
+   "arquivo": "13-seleo-mltipla-com-limite.html",
+   "nome": "Seleção múltipla com limite",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-multipla-com-limite.png"
+  },
+  {
+   "arquivo": "14-seleo-mltipla-sem-selecionar-todos.html",
+   "nome": "Seleção múltipla sem selecionar todos",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--selecao-multipla-sem-selecionar-todos.png"
+  },
+  {
+   "arquivo": "15-mximo-de-labels-selecionadas.html",
+   "nome": "Máximo de labels selecionadas",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--maximo-de-labels-selecionadas.png"
+  },
+  {
+   "arquivo": "16-objetos-customizados.html",
+   "nome": "Objetos customizados",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--objetos-customizados.png"
+  },
+  {
+   "arquivo": "17-appendto-self.html",
+   "nome": "AppendTo self",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--append-to-self.png"
+  },
+  {
+   "arquivo": "18-sem-opes.html",
+   "nome": "Sem opções",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--sem-opcoes.png"
+  },
+  {
+   "arquivo": "19-dentro-de-modal.html",
+   "nome": "Dentro de modal",
+   "imagemEstadoAberto": "shots/components-form-select-exemplos--dentro-de-modal.png"
+  }
+ ]
+}

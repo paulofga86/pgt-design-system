@@ -1,0 +1,1445 @@
+{
+ "componentes": [
+  {
+   "slug": "controls-button",
+   "nome": "Button",
+   "categoria": "Controls",
+   "tag": "ds-pgt-button",
+   "variacoes": 12,
+   "propriedadesConfirmadas": [
+    "ariacontrols",
+    "arialabel",
+    "fragment",
+    "href",
+    "icon",
+    "label",
+    "routerlink",
+    "target",
+    "variant"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-disabled",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label",
+    "aria-pressed"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "controls-dropdown",
+   "nome": "Dropdown",
+   "categoria": "Controls",
+   "tag": "ds-pgt-dropdown",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [
+    "appendto",
+    "triggericon",
+    "triggerlabel",
+    "type"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "ds-dropdown",
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "controls-menu-action",
+   "nome": "Menu Action",
+   "categoria": "Controls",
+   "tag": "ds-pgt-menu-action",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [
+    "titleopcoes"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-dropdown"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "data-display-accordion",
+   "nome": "Accordion",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-accordion",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-collapse",
+    "ds-pgt-collapse__header",
+    "ds-pgt-collapse__header--secondary",
+    "ds-pgt-collapse__title",
+    "ds-pgt-collapse__body",
+    "ds-pgt-collapse__content",
+    "ds-pgt-collapse__icon",
+    "ds-pgt-accordion",
+    "ds-pgt-collapse__body--open",
+    "ds-pgt-collapse__header--static"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-card",
+   "nome": "Card",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-card",
+   "variacoes": 9,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [],
+   "classesBase": [
+    "ds-pgt-card",
+    "ds-pgt-card__header",
+    "ds-pgt-card__body",
+    "ds-pgt-card__footer",
+    "ds-pgt-card__header--secondary",
+    "br-button",
+    "ds-pgt-card__footer--secondary"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-card-function",
+   "nome": "Card Function",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-card-function",
+   "variacoes": 14,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-card-function",
+    "p-4",
+    "ds-pgt-card-function-title",
+    "p-0",
+    "ds-pgt-card",
+    "br-tag",
+    "ds-pgt-card-function-interact",
+    "ds-pgt-card-function-image-mobile"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-collapse",
+   "nome": "Collapse",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-collapse",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [
+    "title"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-collapse",
+    "ds-pgt-collapse__header",
+    "ds-pgt-collapse__icon",
+    "ds-pgt-collapse__body",
+    "ds-pgt-collapse__content",
+    "ds-pgt-collapse__title",
+    "ds-pgt-collapse__body--open",
+    "ds-pgt-collapse__header--secondary",
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-export-menu",
+   "nome": "Export Menu",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-export-menu",
+   "variacoes": 6,
+   "propriedadesConfirmadas": [
+    "nomearquivo"
+   ],
+   "estadosObservados": [
+    "carregando"
+   ],
+   "ariaUsados": [
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "ds-dropdown",
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "data-display-fieldset",
+   "nome": "Fieldset",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-fieldset",
+   "variacoes": 5,
+   "propriedadesConfirmadas": [
+    "legend"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-fieldset",
+    "ds-pgt-fieldset__legend",
+    "ds-pgt-fieldset__body",
+    "ds-pgt-fieldset__content-wrapper",
+    "ds-pgt-fieldset__content",
+    "ds-pgt-fieldset--toggleable",
+    "ds-pgt-fieldset__toggle",
+    "ds-pgt-fieldset__toggler",
+    "ds-pgt-fieldset__legend-text",
+    "ds-pgt-fieldset--collapsed"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-json-viewer",
+   "nome": "JSON Viewer",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-json-viewer",
+   "variacoes": 9,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-legend",
+   "nome": "Legend",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-legend",
+   "variacoes": 6,
+   "propriedadesConfirmadas": [
+    "direction",
+    "title"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-legend__item",
+    "ds-pgt-legend__text",
+    "ds-pgt-legend",
+    "ds-pgt-legend__title",
+    "ds-pgt-legend__list",
+    "ds-pgt-legend__list--row"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-section",
+   "nome": "Section",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-section",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [
+    "class",
+    "id"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-section-details__item",
+    "ds-pgt-section-details__label",
+    "ds-pgt-section-details__value",
+    "ds-pgt-section-details__row",
+    "ds-pgt-section",
+    "ds-pgt-section-details__section",
+    "ds-pgt-section-details__content",
+    "ds-pgt-section-details__row--last",
+    "ds-pgt-section-details__section-title",
+    "ds-pgt-section-details__info"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-table",
+   "nome": "Table",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-table",
+   "variacoes": 36,
+   "propriedadesConfirmadas": [
+    "datakey",
+    "selectionmode"
+   ],
+   "estadosObservados": [
+    "carregando",
+    "desabilitado",
+    "selecionado"
+   ],
+   "ariaUsados": [
+    "aria-busy",
+    "aria-controls",
+    "aria-current",
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-label",
+    "aria-live",
+    "aria-modal",
+    "aria-selected",
+    "aria-sort",
+    "aria-valuenow",
+    "aria-valuetext"
+   ],
+   "classesBase": [
+    "ds-pgt-table__wrappable-column",
+    "ds-pgt-table__mobile-detail",
+    "ds-checkbox-container",
+    "ds-checkbox",
+    "ds-checkbox-native",
+    "ds-checkbox-box",
+    "ds-pgt-table__column-option",
+    "ds-checkbox-label",
+    "ds-checkbox-label-text",
+    "ds-pgt-table__sortable-column"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-tag",
+   "nome": "Tag",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-tag",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [
+    "closelabel",
+    "color",
+    "density",
+    "icon",
+    "iconarialabel",
+    "label",
+    "statusicon",
+    "type",
+    "width"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-tag"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "data-display-timeline",
+   "nome": "Timeline",
+   "categoria": "Data Display",
+   "tag": "ds-pgt-timeline",
+   "variacoes": 5,
+   "propriedadesConfirmadas": [
+    "align",
+    "layout"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "feedback-loader",
+   "nome": "Loader",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-loader",
+   "variacoes": 4,
+   "propriedadesConfirmadas": [
+    "arialabel",
+    "message"
+   ],
+   "estadosObservados": [
+    "carregando",
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-atomic",
+    "aria-busy",
+    "aria-hidden",
+    "aria-label",
+    "aria-live",
+    "aria-modal"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "feedback-message",
+   "nome": "Message",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-message",
+   "variacoes": 7,
+   "propriedadesConfirmadas": [
+    "closelabel",
+    "severity",
+    "title",
+    "type"
+   ],
+   "estadosObservados": [
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "br-message",
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "feedback-progress-bar",
+   "nome": "Progress Bar",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-progress-bar",
+   "variacoes": 5,
+   "propriedadesConfirmadas": [
+    "arialabel",
+    "mode",
+    "unit"
+   ],
+   "estadosObservados": [
+    "carregando",
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-busy",
+    "aria-hidden",
+    "aria-label",
+    "aria-valuemax",
+    "aria-valuemin",
+    "aria-valuenow",
+    "aria-valuetext"
+   ],
+   "classesBase": [
+    "ds-pgt-progress-bar",
+    "ds-pgt-progress-bar__track",
+    "ds-pgt-progress-bar__value",
+    "ds-pgt-progress-bar__label",
+    "ds-pgt-progress-bar__label--on-value",
+    "ds-pgt-progress-bar--indeterminate"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "feedback-toast",
+   "nome": "Toast",
+   "categoria": "Feedback",
+   "tag": "ds-pgt-toast",
+   "variacoes": 6,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-toast-container"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-button-clear-form",
+   "nome": "Button Clear Form",
+   "categoria": "Form",
+   "tag": "ds-pgt-button-clear-form",
+   "variacoes": 3,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-hidden"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-button-search",
+   "nome": "Button Search",
+   "categoria": "Form",
+   "tag": "ds-pgt-button-search",
+   "variacoes": 3,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-calendar",
+   "nome": "Calendar",
+   "categoria": "Form",
+   "tag": "ds-pgt-calendar",
+   "variacoes": 17,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-autocomplete",
+    "aria-controls",
+    "aria-describedby",
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-labelledby",
+    "aria-live",
+    "aria-required"
+   ],
+   "classesBase": [
+    "ds-calendar",
+    "ds-calendar-sr-only",
+    "ds-calendar-wrapper",
+    "ds-calendar-field",
+    "ds-calendar-button",
+    "ds-calendar-wrapper--invalid",
+    "ds-calendar-error",
+    "ds-calendar-required",
+    "ds-calendar-wrapper--readonly",
+    "ds-calendar-wrapper--disabled"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "form-checkbox",
+   "nome": "Checkbox",
+   "categoria": "Form",
+   "tag": "ds-pgt-checkbox",
+   "variacoes": 7,
+   "propriedadesConfirmadas": [
+    "class"
+   ],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live",
+    "aria-required"
+   ],
+   "classesBase": [
+    "ds-checkbox-container",
+    "ds-checkbox",
+    "ds-checkbox-native",
+    "ds-checkbox-box",
+    "ds-checkbox-label",
+    "ds-checkbox-label-text",
+    "ds-checkbox-required",
+    "ds-checkbox--label-hidden",
+    "ds-checkbox--invalid",
+    "ds-calendar-error"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-file-upload",
+   "nome": "File Upload",
+   "categoria": "Form",
+   "tag": "ds-pgt-file-upload",
+   "variacoes": 12,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-labelledby",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-file-upload",
+    "ds-file-upload-native",
+    "ds-file-upload-selector",
+    "ds-file-upload-help",
+    "ds-file-upload-required",
+    "ds-file-upload-selector--invalid",
+    "ds-file-upload-error"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-input-mask",
+   "nome": "Input Mask",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-mask",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-input-mask",
+    "ds-input-mask-field",
+    "ds-input-mask-required",
+    "ds-input-mask-field--invalid",
+    "ds-input-mask-error",
+    "ds-input-mask-field--readonly",
+    "ds-input-mask-field--disabled"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-input-number",
+   "nome": "Input Number",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-number",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live",
+    "aria-valuemax",
+    "aria-valuemin"
+   ],
+   "classesBase": [
+    "ds-input-number",
+    "ds-input-number-wrapper",
+    "ds-input-number-field",
+    "ds-input-number-button",
+    "ds-input-number-buttons",
+    "ds-input-number-required",
+    "ds-input-number-wrapper--invalid",
+    "ds-input-number-error",
+    "ds-input-number-wrapper--readonly",
+    "ds-input-number-wrapper--disabled"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-input-switch",
+   "nome": "Input Switch",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-switch",
+   "variacoes": 8,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "selecionado",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-checked",
+    "aria-describedby",
+    "aria-disabled",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-input-switch",
+    "ds-input-switch-control",
+    "ds-input-switch-native",
+    "ds-input-switch-track",
+    "ds-input-switch-thumb",
+    "ds-input-switch-label",
+    "ds-input-switch-required",
+    "ds-input-switch-control--invalid",
+    "ds-input-switch-error",
+    "ds-input-switch-control--readonly"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-input-text",
+   "nome": "Input Text",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-text",
+   "variacoes": 14,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-input-text",
+    "ds-input-text-field",
+    "ds-input-text-required",
+    "ds-input-text-field--invalid",
+    "ds-input-text-error",
+    "ds-input-text-field--readonly",
+    "ds-input-text-field--disabled"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-input-textarea",
+   "nome": "Input Textarea",
+   "categoria": "Form",
+   "tag": "ds-pgt-input-textarea",
+   "variacoes": 15,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio",
+    "somenteLeitura"
+   ],
+   "ariaUsados": [
+    "aria-atomic",
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-input-textarea",
+    "ds-input-textarea-field",
+    "ds-input-textarea-counter",
+    "ds-input-textarea-required",
+    "ds-input-textarea-field--invalid",
+    "ds-input-textarea-error",
+    "ds-input-textarea-field--auto-resize",
+    "ds-input-textarea-field--readonly",
+    "ds-input-textarea-field--disabled"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-radio-button",
+   "nome": "Radio Button",
+   "categoria": "Form",
+   "tag": "ds-pgt-radio-button",
+   "variacoes": 13,
+   "propriedadesConfirmadas": [
+    "errormessage",
+    "label",
+    "name",
+    "value"
+   ],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-radio-button",
+    "ds-radio-button-control",
+    "ds-radio-button-native",
+    "ds-radio-button-box",
+    "ds-radio-button-dot",
+    "ds-radio-button-label",
+    "ds-radio-button-required",
+    "ds-radio-button-control--invalid",
+    "ds-radio-button-error",
+    "ds-radio-button-control--disabled"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-search",
+   "nome": "Search",
+   "categoria": "Form",
+   "tag": "ds-pgt-search",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-autocomplete",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "ds-pgt-search-wrapper",
+    "br-button",
+    "ds-pgt-search",
+    "ds-pgt-search-container",
+    "ds-pgt-search-input-wrapper",
+    "ds-pgt-search-input"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "form-select",
+   "nome": "Select",
+   "categoria": "Form",
+   "tag": "ds-pgt-select",
+   "variacoes": 19,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado",
+    "erro",
+    "obrigatorio"
+   ],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-invalid",
+    "aria-label",
+    "aria-live",
+    "aria-modal"
+   ],
+   "classesBase": [
+    "ds-select",
+    "ds-select-control",
+    "ds-select-trigger",
+    "ds-select-trigger-content",
+    "ds-select-trigger-label",
+    "ds-select-trigger-label--placeholder",
+    "ds-select-trigger-chevron",
+    "ds-select-required",
+    "ds-select-control--disabled",
+    "ds-select-control--invalid"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "form-select-button",
+   "nome": "Select Button",
+   "categoria": "Form",
+   "tag": "ds-pgt-select-button",
+   "variacoes": 5,
+   "propriedadesConfirmadas": [
+    "arialabel",
+    "class",
+    "optiondisabled",
+    "optionlabel",
+    "optionvalue"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-label",
+    "aria-pressed"
+   ],
+   "classesBase": [
+    "ds-select-button-item",
+    "ds-select-button",
+    "ds-select-button-item--selected"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "foundations-icon",
+   "nome": "Icon",
+   "categoria": "Foundations",
+   "tag": "ds-pgt-icon",
+   "variacoes": 9,
+   "propriedadesConfirmadas": [
+    "arialabel",
+    "color",
+    "iconstyle",
+    "name",
+    "size"
+   ],
+   "estadosObservados": [
+    "carregando"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "foundations-text",
+   "nome": "Text",
+   "categoria": "Foundations",
+   "tag": "ds-pgt-text",
+   "variacoes": 12,
+   "propriedadesConfirmadas": [
+    "element",
+    "lineheight",
+    "size",
+    "tone",
+    "variant",
+    "weight"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "layout-app-header",
+   "nome": "App Header",
+   "categoria": "Layout",
+   "tag": "ds-pgt-app-header",
+   "variacoes": 7,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "carregando"
+   ],
+   "ariaUsados": [
+    "aria-autocomplete",
+    "aria-controls",
+    "aria-expanded",
+    "aria-haspopup",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-item",
+    "br-divider",
+    "br-button",
+    "br-header",
+    "br-avatar",
+    "ds-pgt-search-wrapper",
+    "ds-pgt-search",
+    "ds-pgt-search-container",
+    "ds-pgt-search-input-wrapper",
+    "ds-pgt-search-input"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "layout-footer",
+   "nome": "Footer",
+   "categoria": "Layout",
+   "tag": "ds-pgt-footer",
+   "variacoes": 2,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "carregando"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "br-button",
+    "p-0",
+    "br-footer"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "layout-page-header",
+   "nome": "Page Header",
+   "categoria": "Layout",
+   "tag": "ds-pgt-page-header",
+   "variacoes": 14,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-live"
+   ],
+   "classesBase": [
+    "br-message"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "layout-page-redirect",
+   "nome": "Page Redirect",
+   "categoria": "Layout",
+   "tag": "ds-pgt-page-redirect",
+   "variacoes": 4,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "carregando",
+    "erro"
+   ],
+   "ariaUsados": [
+    "aria-atomic",
+    "aria-hidden",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "layout-wizard",
+   "nome": "Wizard",
+   "categoria": "Layout",
+   "tag": "ds-pgt-wizard",
+   "variacoes": 5,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-current",
+    "aria-label",
+    "aria-labelledby",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-pgt-wizard-step-item",
+    "ds-pgt-wizard-step",
+    "br-button",
+    "ds-pgt-wizard",
+    "ds-pgt-wizard-content",
+    "ds-pgt-button-group",
+    "ds-pgt-wizard-header",
+    "ds-pgt-wizard-loop"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "navigation-breadcrumbs",
+   "nome": "Breadcrumbs",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-breadcrumbs",
+   "variacoes": 8,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-current",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "ds-pgt-breadcrumb"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "navigation-button-back-page",
+   "nome": "Button Back Page",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-button-back-page",
+   "variacoes": 1,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "navigation-button-back-to-top",
+   "nome": "Button Back To Top",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-button-back-to-top",
+   "variacoes": 1,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [],
+   "classesBase": [],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "navigation-paginator",
+   "nome": "Paginator",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-paginator",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-current",
+    "aria-hidden",
+    "aria-label",
+    "aria-live"
+   ],
+   "classesBase": [
+    "ds-pgt-paginator__button",
+    "ds-pgt-paginator",
+    "ds-pgt-paginator__navigation",
+    "ds-pgt-paginator__report",
+    "ds-pgt-paginator__button--active",
+    "ds-pgt-paginator__rows-per-page"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "navigation-tabs",
+   "nome": "Tabs",
+   "categoria": "Navigation",
+   "tag": "ds-pgt-tabs",
+   "variacoes": 6,
+   "propriedadesConfirmadas": [
+    "value"
+   ],
+   "estadosObservados": [
+    "desabilitado",
+    "selecionado"
+   ],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-disabled",
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby",
+    "aria-orientation",
+    "aria-selected"
+   ],
+   "classesBase": [
+    "ds-pgt-tab-button",
+    "ds-pgt-tabpanel",
+    "ds-pgt-tabpanel__content",
+    "br-tab",
+    "ds-pgt-tabs"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "overlay-confirm-dialog",
+   "nome": "Confirm Dialog",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-confirm-dialog",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "overlay-modal",
+   "nome": "Modal",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-modal",
+   "variacoes": 12,
+   "propriedadesConfirmadas": [
+    "header",
+    "width"
+   ],
+   "estadosObservados": [
+    "foco"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby",
+    "aria-modal"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-modal__icon-button",
+    "ds-pgt-modal",
+    "ds-pgt-modal__container",
+    "ds-pgt-modal__header",
+    "ds-pgt-modal__heading",
+    "ds-pgt-modal__title",
+    "ds-pgt-modal__content",
+    "ds-pgt-modal__actions",
+    "br-input"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "overlay-popover",
+   "nome": "Popover",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-popover",
+   "variacoes": 11,
+   "propriedadesConfirmadas": [
+    "arialabel",
+    "position",
+    "role"
+   ],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-haspopup"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "overlay-tooltip",
+   "nome": "Tooltip",
+   "categoria": "Overlay",
+   "tag": "ds-pgt-tooltip-story",
+   "variacoes": 14,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-describedby",
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "patterns-button-group",
+   "nome": "Button Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-button-group",
+   "variacoes": 1,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-button-group"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "patterns-card-function-group",
+   "nome": "Card Function Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-card-function-group",
+   "variacoes": 10,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-card",
+    "ds-pgt-card-function",
+    "p-4",
+    "ds-pgt-card-function-image-mobile",
+    "ds-pgt-card-function-title",
+    "br-tag",
+    "p-0",
+    "ds-pgt-card-function-group"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "patterns-modal-actions",
+   "nome": "Modal Actions",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-modal-actions",
+   "variacoes": 7,
+   "propriedadesConfirmadas": [
+    "header",
+    "primarybuttonicon",
+    "primarybuttonlabel",
+    "secondarybuttonicon",
+    "secondarybuttonlabel",
+    "tertiarybuttonlabel",
+    "width"
+   ],
+   "estadosObservados": [
+    "desabilitado"
+   ],
+   "ariaUsados": [
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby",
+    "aria-modal"
+   ],
+   "classesBase": [
+    "br-button",
+    "ds-pgt-modal__icon-button",
+    "ds-pgt-modal",
+    "ds-pgt-modal__container",
+    "ds-pgt-modal__header",
+    "ds-pgt-modal__heading",
+    "ds-pgt-modal__title",
+    "ds-pgt-modal__actions",
+    "ds-pgt-modal__content",
+    "ds-pgt-modal__footer"
+   ],
+   "temImagemDeEstadoAberto": true
+  },
+  {
+   "slug": "patterns-section-details-deprecated",
+   "nome": "Section Details (Deprecated)",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-section-details",
+   "variacoes": 1,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-section-details__item",
+    "ds-pgt-section-details__label",
+    "ds-pgt-section-details__value",
+    "ds-pgt-accordion",
+    "ds-pgt-collapse",
+    "ds-pgt-collapse__header",
+    "ds-pgt-collapse__header--secondary",
+    "ds-pgt-collapse__title",
+    "ds-pgt-collapse__icon",
+    "ds-pgt-collapse__body"
+   ],
+   "temImagemDeEstadoAberto": false
+  },
+  {
+   "slug": "patterns-section-group",
+   "nome": "Section Group",
+   "categoria": "Patterns",
+   "tag": "ds-pgt-section-group",
+   "variacoes": 8,
+   "propriedadesConfirmadas": [],
+   "estadosObservados": [],
+   "ariaUsados": [
+    "aria-controls",
+    "aria-expanded",
+    "aria-hidden",
+    "aria-label",
+    "aria-labelledby"
+   ],
+   "classesBase": [
+    "ds-pgt-section-details__item",
+    "ds-pgt-section-details__label",
+    "ds-pgt-section-details__value",
+    "ds-pgt-section-details__row",
+    "ds-pgt-section",
+    "ds-pgt-section-details__section",
+    "ds-pgt-section-details__content",
+    "ds-pgt-collapse",
+    "ds-pgt-collapse__header",
+    "ds-pgt-collapse__header--secondary"
+   ],
+   "temImagemDeEstadoAberto": false
+  }
+ ]
+}

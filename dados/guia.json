@@ -1,0 +1,715 @@
+{
+ "controls-button": {
+  "resumo": "O botão do sistema, nas três hierarquias do gov.br: primário, secundário e terciário.",
+  "uso": "Cada tela tem uma ação principal e ela é a única em primário. O resto desce para secundário ou terciário. O rótulo diz o que vai acontecer, com verbo: Salvar, Enviar, Gerar relatório.",
+  "quandoUsar": [
+   "A ação que fecha a tarefa da tela, em primário.",
+   "Ações de apoio ao lado da principal, em secundário.",
+   "Ações discretas dentro de listas e cabeçalhos, em terciário ou só com ícone."
+  ],
+  "eviteQuando": [
+   "Dois botões primários na mesma tela. Quem olha não sabe qual é o caminho.",
+   "Botão só com ícone sem rótulo de acessibilidade. Quem usa leitor de tela fica sem saber o que é.",
+   "Rótulo genérico como OK ou Enviar quando dá para dizer o que acontece."
+  ]
+ },
+ "controls-dropdown": {
+  "resumo": "Botão que abre uma lista curta de ações, com suporte a grupos que abrem e fecham.",
+  "uso": "Serve para guardar ações que não cabem na tela sem sumir com elas. O gatilho pode ser um botão comum ou só um ícone.",
+  "quandoUsar": [
+   "Mais de três ações no mesmo lugar e espaço curto.",
+   "Ações que não são o caminho principal, mas precisam estar à mão.",
+   "Quando as ações se organizam em grupos."
+  ],
+  "eviteQuando": [
+   "Para escolher um valor de formulário. Isso é o Select.",
+   "Para uma única ação. Um botão direto resolve.",
+   "Para navegação entre páginas. Use o menu ou as abas."
+  ]
+ },
+ "controls-menu-action": {
+  "resumo": "Barra de ações que decide sozinha o que fica visível e o que vai para dentro do menu.",
+  "uso": "Você entrega a lista de ações e o componente mostra as principais na linha e esconde as demais atrás dos três pontos. Resolve a tela estreita sem você escrever regra.",
+  "quandoUsar": [
+   "Linha de tabela ou cartão com várias ações possíveis.",
+   "A mesma tela precisa funcionar no computador e no celular.",
+   "Algumas ações só aparecem para certos perfis."
+  ],
+  "eviteQuando": [
+   "Quando todas as ações têm o mesmo peso e cabem na tela. Botões soltos ficam mais claros.",
+   "Para ações destrutivas sozinhas, sem confirmação depois."
+  ]
+ },
+ "data-display-accordion": {
+  "resumo": "Painéis empilhados que abrem um de cada vez ou vários ao mesmo tempo.",
+  "uso": "Quebra uma página longa em partes que a pessoa abre quando precisa. Dá para deixar um painel aberto de saída e travar painéis que não devem fechar.",
+  "quandoUsar": [
+   "Conteúdo longo dividido em assuntos independentes.",
+   "Perguntas frequentes, detalhes de um processo, blocos opcionais de formulário.",
+   "Quando a maior parte das pessoas só vai olhar um pedaço."
+  ],
+  "eviteQuando": [
+   "Para esconder algo que todo mundo precisa ler.",
+   "Com um painel só. Use o Collapse.",
+   "Dentro de outro accordion. Vira labirinto."
+  ]
+ },
+ "data-display-card": {
+  "resumo": "Caixa branca com cabeçalho e rodapé opcionais para agrupar um assunto.",
+  "uso": "A peça neutra de agrupamento. Cabeçalho e rodapé têm versão secundária, mais discreta, para quando o cartão não é o destaque da tela.",
+  "quandoUsar": [
+   "Agrupar um assunto que tem começo, meio e fim.",
+   "Colocar lado a lado blocos de mesmo peso.",
+   "Dar moldura a um resumo ou a um gráfico."
+  ],
+  "eviteQuando": [
+   "Cartão dentro de cartão.",
+   "Para um parágrafo solto. A moldura não acrescenta nada.",
+   "Como substituto de tabela quando os dados se comparam entre si."
+  ]
+ },
+ "data-display-card-function": {
+  "resumo": "Cartão de atalho para uma funcionalidade, com favorito, selo de novidade e ações.",
+  "uso": "É o cartão das telas de entrada: leva para uma função do sistema. Pode ser clicável inteiro ou ter botões próprios, marcar favorito e sinalizar o que é novo.",
+  "quandoUsar": [
+   "Página inicial ou hub que lista o que o sistema faz.",
+   "Quando a pessoa precisa marcar os atalhos que mais usa.",
+   "Para destacar função recém-lançada."
+  ],
+  "eviteQuando": [
+   "Para conteúdo que não leva a lugar nenhum.",
+   "Misturando cartão clicável e cartão com botões no mesmo grupo. Escolha um jeito."
+  ]
+ },
+ "data-display-collapse": {
+  "resumo": "Um bloco só que abre e fecha, com variação secundária e controle externo.",
+  "uso": "Versão simples do accordion, para um trecho opcional. Dá para abrir e fechar por fora, a partir de outro botão da tela.",
+  "quandoUsar": [
+   "Detalhe que poucos vão querer ver.",
+   "Filtros avançados acima de uma lista.",
+   "Texto de ajuda que não pode roubar a atenção."
+  ],
+  "eviteQuando": [
+   "Com vários blocos irmãos. Isso é accordion.",
+   "Para esconder erro de formulário. Erro aparece sempre."
+  ]
+ },
+ "data-display-export-menu": {
+  "resumo": "Menu de exportação com os formatos do sistema e aviso de progresso.",
+  "uso": "Fica no canto de listas e relatórios. Mostra carregando enquanto o arquivo é gerado e avisa quando termina.",
+  "quandoUsar": [
+   "Tabela ou relatório que a pessoa precisa levar para fora.",
+   "Quando existe mais de um formato possível.",
+   "Quando a geração demora e precisa de aviso."
+  ],
+  "eviteQuando": [
+   "Para download de um arquivo já pronto. Um botão basta.",
+   "Sem mostrar o que está acontecendo durante a espera."
+  ]
+ },
+ "data-display-fieldset": {
+  "resumo": "Moldura com legenda para agrupar campos relacionados, podendo recolher.",
+  "uso": "Marca visual e semanticamente que aqueles campos são do mesmo assunto. Quem usa leitor de tela ouve a legenda antes de cada campo.",
+  "quandoUsar": [
+   "Grupo de campos do mesmo tema dentro de um formulário longo.",
+   "Grupos de opções, onde a pergunta precisa ser anunciada.",
+   "Partes opcionais do formulário, recolhidas de saída."
+  ],
+  "eviteQuando": [
+   "Para um campo só.",
+   "Como caixa decorativa, sem legenda."
+  ]
+ },
+ "data-display-json-viewer": {
+  "resumo": "Visualizador de JSON com árvore que abre e fecha.",
+  "uso": "Peça de diagnóstico: mostra o conteúdo cru de um registro ou de uma integração sem quebrar a tela.",
+  "quandoUsar": [
+   "Tela técnica, log, detalhe de integração.",
+   "Suporte precisando ver o que veio da outra ponta.",
+   "Conferência de dados brutos."
+  ],
+  "eviteQuando": [
+   "Em tela de usuário final. Traduza os dados antes.",
+   "Para dado que já cabe numa tabela."
+  ]
+ },
+ "data-display-legend": {
+  "resumo": "Legenda que explica o que cada cor ou ícone quer dizer.",
+  "uso": "Anda junto de gráfico, tabela com status colorido ou linha do tempo. Some sozinha quando não há itens.",
+  "quandoUsar": [
+   "Sempre que a cor carrega significado.",
+   "Status de processo representados por ícone.",
+   "Gráficos com mais de uma série."
+  ],
+  "eviteQuando": [
+   "Quando a tela já nomeia cada status por extenso.",
+   "Como único jeito de distinguir informação. A cor nunca anda sozinha."
+  ]
+ },
+ "data-display-section": {
+  "resumo": "Seção de página com título, rótulo e ajuda, e colunas que se alinham entre si.",
+  "uso": "O bloco padrão de leitura das telas de detalhe: um título, um conjunto de pares rótulo e valor, e as colunas alinhadas mesmo quando têm quantidades diferentes de linhas.",
+  "quandoUsar": [
+   "Tela de visualização de um registro.",
+   "Resumo antes de confirmar um envio.",
+   "Quando um campo precisa de explicação curta ao lado do rótulo."
+  ],
+  "eviteQuando": [
+   "Para dados que a pessoa edita. Isso é formulário.",
+   "Para listas comparáveis. Use tabela."
+  ]
+ },
+ "data-display-table": {
+  "resumo": "A tabela do sistema: ordenação, filtros, paginação local ou no servidor, seleção e colunas fixas.",
+  "uso": "O componente mais completo do catálogo, com 36 exemplos. Cobre desde a lista simples até carregamento sob demanda com filtro vindo do servidor.",
+  "quandoUsar": [
+   "Dados que se comparam linha a linha.",
+   "Listas que precisam de ordenação, filtro ou paginação.",
+   "Quando a pessoa seleciona itens para agir em lote."
+  ],
+  "eviteQuando": [
+   "Para um registro só. Use Section.",
+   "Para leitura no celular sem pensar no que cada coluna vira.",
+   "Como grade de layout."
+  ]
+ },
+ "data-display-tag": {
+  "resumo": "Etiqueta de status, categoria ou contagem, em várias cores e densidades.",
+  "uso": "Diz em uma palavra em que pé está algo. Pode ser removível quando representa um filtro aplicado.",
+  "quandoUsar": [
+   "Situação de um processo numa lista.",
+   "Categoria ou marcador de um registro.",
+   "Filtros aplicados, com o X para tirar."
+  ],
+  "eviteQuando": [
+   "Como botão de ação.",
+   "Com frase inteira dentro.",
+   "Usando só a cor para diferenciar. O texto precisa dizer."
+  ]
+ },
+ "data-display-timeline": {
+  "resumo": "Linha do tempo vertical, alternada ou horizontal, com conteúdo livre em cada marco.",
+  "uso": "Conta a história de um processo na ordem em que aconteceu. Cada marco aceita texto simples ou um cartão inteiro.",
+  "quandoUsar": [
+   "Histórico de uma solicitação ou de um processo.",
+   "Etapas já cumpridas, com data e responsável.",
+   "Trilha de auditoria."
+  ],
+  "eviteQuando": [
+   "Para um fluxo que a pessoa ainda vai percorrer. Isso é o Wizard.",
+   "Para lista sem ordem cronológica."
+  ]
+ },
+ "feedback-loader": {
+  "resumo": "Aviso de carregamento que cobre a tela, com mensagem e contagem de operações.",
+  "uso": "Trava a interação enquanto algo acontece. Aguenta várias operações ao mesmo tempo e só some quando a última termina.",
+  "quandoUsar": [
+   "Envio que não pode ser interrompido.",
+   "Carregamento inicial de uma tela inteira.",
+   "Quando continuar mexendo na tela geraria erro."
+  ],
+  "eviteQuando": [
+   "Para carregamento rápido e local. Prefira o aviso dentro do próprio bloco.",
+   "Sem mensagem dizendo o que está acontecendo."
+  ]
+ },
+ "feedback-message": {
+  "resumo": "Mensagem fixa na página, nas severidades do gov.br, com opção de fechar.",
+  "uso": "Fica onde o assunto está, ao contrário do toast. Serve para erro de formulário, aviso de regra e confirmação que precisa continuar na tela.",
+  "quandoUsar": [
+   "Resumo dos erros no topo de um formulário.",
+   "Aviso de prazo ou de regra que vale para a tela toda.",
+   "Resultado de uma ação que a pessoa precisa reler depois."
+  ],
+  "eviteQuando": [
+   "Para confirmação passageira. Use o toast.",
+   "Empilhando várias mensagens da mesma severidade.",
+   "Como texto de ajuda de um campo."
+  ]
+ },
+ "feedback-progress-bar": {
+  "resumo": "Barra de progresso com percentual, unidade personalizada ou modo indeterminado.",
+  "uso": "Mostra quanto falta. Quando não dá para saber, o modo indeterminado avisa que ainda está rodando.",
+  "quandoUsar": [
+   "Upload, exportação ou processamento demorado.",
+   "Etapas concluídas de um preenchimento longo.",
+   "Qualquer espera acima de alguns segundos."
+  ],
+  "eviteQuando": [
+   "Para espera curta.",
+   "Com percentual que não corresponde ao que está acontecendo."
+  ]
+ },
+ "feedback-toast": {
+  "resumo": "Aviso flutuante e passageiro, com severidade, tempo configurável e fila.",
+  "uso": "Confirma que algo deu certo sem atrapalhar. Some sozinho, por isso nunca carrega informação que a pessoa precise reler.",
+  "quandoUsar": [
+   "Salvo com sucesso, item removido, link copiado.",
+   "Erro de rede que não impede continuar.",
+   "Aviso curto depois de uma ação."
+  ],
+  "eviteQuando": [
+   "Para erro que exige correção. A mensagem precisa ficar na tela.",
+   "Para texto longo.",
+   "Disparando vários ao mesmo tempo pela mesma ação."
+  ]
+ },
+ "form-button-clear-form": {
+  "resumo": "Botão pronto de limpar formulário.",
+  "uso": "Padroniza o rótulo e a posição do limpar nas telas de busca e cadastro, para não variar de tela para tela.",
+  "quandoUsar": [
+   "Ao lado do botão de buscar, em filtros.",
+   "Formulário longo onde recomeçar é comum."
+  ],
+  "eviteQuando": [
+   "Em formulário de edição de registro existente. Limpar ali parece apagar o dado.",
+   "Sem confirmação quando o preenchimento foi demorado."
+  ]
+ },
+ "form-button-search": {
+  "resumo": "Botão pronto de buscar.",
+  "uso": "Mesma ideia do limpar: o botão de busca sempre com o mesmo texto, ícone e posição.",
+  "quandoUsar": [
+   "Fechando uma linha de filtros.",
+   "Formulário de consulta."
+  ],
+  "eviteQuando": [
+   "Quando a busca já acontece enquanto a pessoa digita.",
+   "Como ação principal de uma tela que não é de consulta."
+  ]
+ },
+ "form-calendar": {
+  "resumo": "Campo de data e hora com intervalo, formatos, passo de minutos e seleção só de mês e ano.",
+  "uso": "Cobre quase tudo que envolve data: data simples, data com hora, intervalo, só mês e ano. Tem estados de erro, obrigatório, somente leitura e desabilitado.",
+  "quandoUsar": [
+   "Qualquer campo de data.",
+   "Períodos de consulta, com data inicial e final.",
+   "Agendamento com hora."
+  ],
+  "eviteQuando": [
+   "Para data que a pessoa sabe de cor, como nascimento. Um campo com máscara costuma ser mais rápido.",
+   "Sem dizer qual formato o campo espera."
+  ]
+ },
+ "form-checkbox": {
+  "resumo": "Caixa de marcação, com estado indeterminado e rótulo que pode ficar só para leitor de tela.",
+  "uso": "Para escolhas independentes entre si. O estado indeterminado serve ao item pai de uma lista parcialmente marcada.",
+  "quandoUsar": [
+   "Aceite de termos.",
+   "Vários itens selecionáveis de uma lista.",
+   "Marcar tudo no topo de uma tabela."
+  ],
+  "eviteQuando": [
+   "Para escolha entre opções que se excluem. Isso é Radio.",
+   "Para ligar e desligar um comportamento na hora. Isso é o Switch.",
+   "Sem rótulo, visual ou de acessibilidade."
+  ]
+ },
+ "form-file-upload": {
+  "resumo": "Campo de envio de arquivo com tipo aceito, limite de tamanho, múltiplos e estado inválido.",
+  "uso": "Diz de antemão o que aceita e quanto cabe, e avisa na hora quando o arquivo não serve.",
+  "quandoUsar": [
+   "Anexar documento a um processo.",
+   "Envio de imagem ou PDF com regra de formato.",
+   "Vários arquivos de uma vez."
+  ],
+  "eviteQuando": [
+   "Sem dizer formato e tamanho aceitos antes de a pessoa escolher.",
+   "Sem mostrar o que já foi anexado."
+  ]
+ },
+ "form-input-mask": {
+  "resumo": "Campo com máscara para CPF, CNPJ, telefone, códigos e afins.",
+  "uso": "Guia a digitação e pode devolver o valor com ou sem a máscara, conforme o sistema do outro lado espera.",
+  "quandoUsar": [
+   "Documentos e telefones.",
+   "Códigos com formato fixo.",
+   "Qualquer campo onde o formato ajuda a não errar."
+  ],
+  "eviteQuando": [
+   "Em campo de formato variável.",
+   "Quando a máscara impede colar um valor válido."
+  ]
+ },
+ "form-input-number": {
+  "resumo": "Campo numérico com moeda, percentual, botões de mais e menos.",
+  "uso": "Trata número como número: alinhamento, separador e limites. Os botões servem a quantidades pequenas.",
+  "quandoUsar": [
+   "Valores em reais.",
+   "Percentuais.",
+   "Quantidades, com os botões quando o número é baixo."
+  ],
+  "eviteQuando": [
+   "Para código numérico como CEP ou matrícula. Use máscara.",
+   "Com botões quando o número pode ser alto."
+  ]
+ },
+ "form-input-switch": {
+  "resumo": "Chave de ligar e desligar, com estado obrigatório, erro, somente leitura e desabilitado.",
+  "uso": "Liga ou desliga algo na hora. Se a mudança só vale depois de salvar, um checkbox comunica melhor.",
+  "quandoUsar": [
+   "Preferência que vale imediatamente.",
+   "Ligar um filtro ou uma notificação."
+  ],
+  "eviteQuando": [
+   "Dentro de formulário que só aplica ao salvar.",
+   "Para aceite de termos.",
+   "Quando o rótulo não deixa claro o que é estar ligado."
+  ]
+ },
+ "form-input-text": {
+  "resumo": "Campo de texto com os tipos do HTML: e-mail, senha, busca, telefone, endereço.",
+  "uso": "A base dos formulários. O tipo certo muda o teclado no celular e a validação do navegador.",
+  "quandoUsar": [
+   "Qualquer texto de uma linha.",
+   "E-mail, senha e URL, com o tipo correspondente.",
+   "Campo com ajuda e mensagem de erro."
+  ],
+  "eviteQuando": [
+   "Para texto longo. Use o Textarea.",
+   "Com formato fixo. Use a máscara.",
+   "Sem rótulo visível, a não ser quando o contexto já diz tudo."
+  ]
+ },
+ "form-input-textarea": {
+  "resumo": "Campo de texto longo com contador, limite, altura automática e conversão para maiúsculas.",
+  "uso": "Para texto livre. O contador precisa aparecer sempre que existir limite.",
+  "quandoUsar": [
+   "Justificativa, observação, descrição.",
+   "Campo com limite de caracteres.",
+   "Texto que cresce enquanto a pessoa escreve."
+  ],
+  "eviteQuando": [
+   "Para resposta de uma linha.",
+   "Com limite escondido. A pessoa descobre que estourou ao tentar salvar."
+  ]
+ },
+ "form-radio-button": {
+  "resumo": "Escolha única dentro de um grupo, com erro, obrigatório e valor numérico.",
+  "uso": "Mostra todas as opções ao mesmo tempo. Acima de cinco ou seis, o Select lê melhor.",
+  "quandoUsar": [
+   "Poucas opções que se excluem.",
+   "Quando comparar as opções lado a lado ajuda.",
+   "Resposta obrigatória de um formulário."
+  ],
+  "eviteQuando": [
+   "Com muitas opções.",
+   "Para uma pergunta de sim ou não que caberia num checkbox.",
+   "Sem opção marcada de saída quando existe um padrão razoável."
+  ]
+ },
+ "form-search": {
+  "resumo": "Campo de busca com sugestões, atraso configurável e aviso de nada encontrado.",
+  "uso": "Busca enquanto a pessoa digita. O atraso evita disparar consulta a cada tecla.",
+  "quandoUsar": [
+   "Buscar dentro de uma lista grande.",
+   "Campo de pesquisa do cabeçalho.",
+   "Quando sugerir resultados acelera o caminho."
+  ],
+  "eviteQuando": [
+   "Para filtro de poucas opções. Um Select com filtro resolve.",
+   "Sem dizer nada quando não há resultado."
+  ]
+ },
+ "form-select": {
+  "resumo": "Seleção simples ou múltipla, com filtro, limpar, chips, limite e objetos customizados.",
+  "uso": "O campo de escolha mais completo do catálogo, com 19 exemplos. Funciona dentro de modal e pode se ancorar a si mesmo quando o espaço é apertado.",
+  "quandoUsar": [
+   "Escolha entre muitas opções.",
+   "Seleção múltipla com chips.",
+   "Listas que vêm do servidor."
+  ],
+  "eviteQuando": [
+   "Com duas ou três opções. Radio ou SelectButton ficam mais rápidos.",
+   "Sem filtro quando a lista é longa.",
+   "Sem avisar quando não há nenhuma opção disponível."
+  ]
+ },
+ "form-select-button": {
+  "resumo": "Grupo de botões que funciona como escolha, simples ou múltipla.",
+  "uso": "Deixa as opções à vista, no formato de botão. Bom para alternar visões.",
+  "quandoUsar": [
+   "Poucas opções curtas.",
+   "Alternar entre modos de visualização.",
+   "Filtro rápido no topo de uma lista."
+  ],
+  "eviteQuando": [
+   "Com rótulos longos.",
+   "Com muitas opções. Vira parede de botões.",
+   "Quando a escolha dispara ação. Isso é botão."
+  ]
+ },
+ "foundations-icon": {
+  "resumo": "Ícone do Font Awesome com tamanho, estilo, cor, largura fixa e animação.",
+  "uso": "Todo ícone é decorativo ou semântico. Decorativo acompanha texto e fica escondido do leitor de tela; semântico anda sozinho e precisa de rótulo.",
+  "quandoUsar": [
+   "Reforçar o sentido de um botão ou de um status.",
+   "Alinhar listas, com a largura fixa.",
+   "Indicar carregamento, com a animação."
+  ],
+  "eviteQuando": [
+   "Como única informação, sem texto nem rótulo.",
+   "Trocando o sentido de um ícone já conhecido.",
+   "Em tamanho pequeno demais para distinguir."
+  ]
+ },
+ "foundations-text": {
+  "resumo": "Componente de texto que aplica a escala tipográfica do gov.br e separa o visual do significado.",
+  "uso": "Permite usar a aparência de um título sem ser um título no código, e o contrário. A hierarquia do documento continua certa para quem usa leitor de tela.",
+  "quandoUsar": [
+   "Títulos e textos de tela.",
+   "Quando a aparência precisa diferir da hierarquia real.",
+   "Para manter a escala sem escrever CSS."
+  ],
+  "eviteQuando": [
+   "Escrevendo tamanho de fonte na mão.",
+   "Pulando níveis de título por motivo visual."
+  ]
+ },
+ "layout-app-header": {
+  "resumo": "Cabeçalho do sistema, com identificação, busca e área de login.",
+  "uso": "A faixa de cima de todas as telas. Tem versão com e sem busca, e trata o caso de login ou busca fora do ar.",
+  "quandoUsar": [
+   "Topo de qualquer tela do sistema.",
+   "Quando a busca é global.",
+   "Para mostrar quem está logado."
+  ],
+  "eviteQuando": [
+   "Mudando de tela para tela.",
+   "Com mais de uma ação principal competindo."
+  ]
+ },
+ "layout-footer": {
+  "resumo": "Rodapé institucional, com variação para o período de defeso eleitoral.",
+  "uso": "Fecha a página com a identificação do órgão. A variação eleitoral existe porque a lei muda o que pode aparecer ali.",
+  "quandoUsar": [
+   "Fim de todas as telas públicas.",
+   "Durante o defeso, na versão correspondente."
+  ],
+  "eviteQuando": [
+   "Como lugar de navegação principal.",
+   "Com conteúdo que muda por tela."
+  ]
+ },
+ "layout-page-header": {
+  "resumo": "Cabeçalho da página: título, subtítulos, informação de apoio e alerta.",
+  "uso": "Diz onde a pessoa está e o que precisa saber antes de começar. O nível do título é configurável para a hierarquia ficar certa.",
+  "quandoUsar": [
+   "Topo de toda tela de conteúdo.",
+   "Quando existe aviso que vale para a tela inteira.",
+   "Quando o título precisa de contexto em uma linha."
+  ],
+  "eviteQuando": [
+   "Repetindo o que o breadcrumb já disse.",
+   "Com alerta permanente que ninguém mais lê."
+  ]
+ },
+ "layout-page-redirect": {
+  "resumo": "Tela cheia de aviso: sem permissão, sessão expirada, recurso fora do ar.",
+  "uso": "Padroniza o beco sem saída. Explica o que houve e oferece o caminho de volta.",
+  "quandoUsar": [
+   "Acesso negado.",
+   "Sessão que caiu.",
+   "Funcionalidade indisponível no momento."
+  ],
+  "eviteQuando": [
+   "Para erro de um campo.",
+   "Sem oferecer para onde ir depois."
+  ]
+ },
+ "layout-wizard": {
+  "resumo": "Fluxo em etapas, com entrada no meio do caminho e título de etapa opcional.",
+  "uso": "Quebra um preenchimento longo em passos. Mostra onde a pessoa está e quanto falta.",
+  "quandoUsar": [
+   "Cadastro longo.",
+   "Processo com ordem obrigatória.",
+   "Quando o rascunho é retomado do ponto onde parou."
+  ],
+  "eviteQuando": [
+   "Para formulário curto.",
+   "Quando a ordem não importa. Use abas.",
+   "Sem deixar voltar e revisar."
+  ]
+ },
+ "navigation-breadcrumbs": {
+  "resumo": "Trilha de navegação com ícones, link externo, ação e tratamento de rótulos longos.",
+  "uso": "Mostra o caminho até a tela atual e deixa subir um nível. Em telas profundas é o que evita a pessoa se perder.",
+  "quandoUsar": [
+   "Qualquer tela abaixo do primeiro nível.",
+   "Hierarquias de três níveis ou mais."
+  ],
+  "eviteQuando": [
+   "Na página inicial.",
+   "Como substituto do menu.",
+   "Com a tela atual sendo link."
+  ]
+ },
+ "navigation-button-back-page": {
+  "resumo": "Botão de voltar para a tela anterior.",
+  "uso": "Padroniza o voltar onde o navegador não basta, como depois de um fluxo com etapas.",
+  "quandoUsar": [
+   "Telas de detalhe abertas a partir de uma lista.",
+   "Fim de um fluxo em etapas."
+  ],
+  "eviteQuando": [
+   "Como única saída da tela.",
+   "Quando voltar perde dados preenchidos e nada avisa."
+  ]
+ },
+ "navigation-button-back-to-top": {
+  "resumo": "Botão flutuante que leva ao topo da página.",
+  "uso": "Aparece em páginas longas. Pequeno detalhe que poupa rolagem.",
+  "quandoUsar": [
+   "Listas e relatórios longos.",
+   "Páginas de conteúdo extenso."
+  ],
+  "eviteQuando": [
+   "Em tela que cabe na janela.",
+   "Cobrindo ação importante no canto."
+  ]
+ },
+ "navigation-paginator": {
+  "resumo": "Paginação com escolha de quantidade por página e tratamento de lista vazia.",
+  "uso": "Fecha listas longas. Tem versão sem links numerados, para quando o total não é conhecido.",
+  "quandoUsar": [
+   "Tabelas e listas com muitos registros.",
+   "Quando a pessoa precisa escolher quantos itens ver.",
+   "Resultado de busca."
+  ],
+  "eviteQuando": [
+   "Com poucos itens.",
+   "Sem dizer quantos resultados existem no total."
+  ]
+ },
+ "navigation-tabs": {
+  "resumo": "Abas horizontais ou verticais, que viram accordion no celular.",
+  "uso": "Divide uma tela em visões paralelas. No celular, a versão accordion evita abas espremidas.",
+  "quandoUsar": [
+   "Visões diferentes do mesmo registro.",
+   "Conteúdo que não precisa ser lido em ordem."
+  ],
+  "eviteQuando": [
+   "Para etapas com ordem. Isso é Wizard.",
+   "Com uma aba só.",
+   "Escondendo atrás de aba algo que precisa ser visto."
+  ]
+ },
+ "overlay-confirm-dialog": {
+  "resumo": "Caixa de confirmação com variações de botão, largura e regras de fechamento.",
+  "uso": "Pergunta antes de algo que não dá para desfazer. O texto do botão diz a ação, não apenas Sim.",
+  "quandoUsar": [
+   "Excluir registro.",
+   "Sair sem salvar.",
+   "Qualquer ação sem volta."
+  ],
+  "eviteQuando": [
+   "Para confirmar o que é reversível.",
+   "Com botão escrito apenas Sim ou OK.",
+   "Em sequência, uma confirmação atrás da outra."
+  ]
+ },
+ "overlay-modal": {
+  "resumo": "Janela sobre a tela, com tamanhos, maximizar e controle de fechamento.",
+  "uso": "Interrompe para resolver algo pontual. Quando a tarefa é longa, uma página própria funciona melhor.",
+  "quandoUsar": [
+   "Formulário curto sem sair do contexto.",
+   "Detalhe de um item da lista.",
+   "Confirmação com conteúdo além de texto."
+  ],
+  "eviteQuando": [
+   "Para fluxo com várias etapas.",
+   "Modal abrindo outro modal.",
+   "Sem jeito de fechar pelo teclado."
+  ]
+ },
+ "overlay-popover": {
+  "resumo": "Balão ancorado a um elemento, com posição automática e conteúdo interativo.",
+  "uso": "Mostra conteúdo extra sem tirar a pessoa do lugar. Diferente do tooltip, aceita botões e links dentro.",
+  "quandoUsar": [
+   "Menu de ações junto do gatilho.",
+   "Explicação com link dentro.",
+   "Filtro rápido ancorado a um botão."
+  ],
+  "eviteQuando": [
+   "Para texto curto de ajuda. Use tooltip.",
+   "Para formulário inteiro. Use modal.",
+   "Com conteúdo que precisa continuar visível."
+  ]
+ },
+ "overlay-tooltip": {
+  "resumo": "Dica curta ao passar o mouse ou focar, em qualquer posição, com atraso e cor própria.",
+  "uso": "Complementa, nunca substitui. O conteúdo é sanitizado, então HTML colado ali não executa.",
+  "quandoUsar": [
+   "Explicar um botão só com ícone.",
+   "Dar o nome inteiro de um rótulo cortado.",
+   "Nota curta sobre um campo."
+  ],
+  "eviteQuando": [
+   "Para informação obrigatória.",
+   "Com conteúdo clicável dentro.",
+   "Em elemento que não recebe foco pelo teclado."
+  ]
+ },
+ "patterns-button-group": {
+  "resumo": "Agrupamento padrão de botões, com espaçamento e ordem definidos.",
+  "uso": "Resolve a ordem e a distância entre botões para não variar de tela para tela.",
+  "quandoUsar": [
+   "Rodapé de formulário.",
+   "Linha de ações no topo de uma lista."
+  ],
+  "eviteQuando": [
+   "Com mais de três botões.",
+   "Misturando ação principal e navegação."
+  ]
+ },
+ "patterns-card-function-group": {
+  "resumo": "Grade de cartões de função, com fundos alternados e favoritos.",
+  "uso": "Monta a tela de entrada do sistema: vários atalhos organizados em grupos, com fundo primário ou secundário por bloco.",
+  "quandoUsar": [
+   "Página inicial com os módulos do sistema.",
+   "Hub de funcionalidades por perfil."
+  ],
+  "eviteQuando": [
+   "Com um cartão só.",
+   "Misturando fundos sem critério."
+  ]
+ },
+ "patterns-modal-actions": {
+  "resumo": "Rodapé padrão de modal: ações, ordem, e o que fecha ou não fecha a janela.",
+  "uso": "Garante que confirmar e cancelar fiquem sempre no mesmo lugar, inclusive no modal largo.",
+  "quandoUsar": [
+   "Todo modal com mais de uma ação.",
+   "Quando uma ação precisa rodar sem fechar.",
+   "Modal informativo, só com fechar."
+  ],
+  "eviteQuando": [
+   "Com mais de três ações.",
+   "Trocando a ordem de confirmar e cancelar entre telas."
+  ]
+ },
+ "patterns-section-details-deprecated": {
+  "resumo": "Padrão antigo de seção de detalhes. Não use em tela nova.",
+  "uso": "Está no catálogo para quem precisa reconhecer o padrão em telas antigas. O substituto é a Section, junto com o Section Group.",
+  "quandoUsar": [
+   "Só para manutenção de tela que já usa."
+  ],
+  "eviteQuando": [
+   "Em qualquer tela nova.",
+   "Ao refazer uma tela. Aproveite para trocar."
+  ],
+  "notas": "Marcado como descontinuado no próprio catálogo. Troque por Section ou Section Group."
+ },
+ "patterns-section-group": {
+  "resumo": "Grupo de seções que recolhem, uma por vez ou várias, com ajuda e conteúdo dinâmico.",
+  "uso": "Organiza telas de detalhe compridas em blocos que a pessoa abre conforme precisa, mantendo o alinhamento das colunas.",
+  "quandoUsar": [
+   "Tela de visualização com muitos blocos.",
+   "Detalhe de processo com partes opcionais.",
+   "Quando cada bloco tem explicação própria."
+  ],
+  "eviteQuando": [
+   "Com um bloco só. Use Section.",
+   "Escondendo o bloco mais importante da tela."
+  ]
+ }
+}

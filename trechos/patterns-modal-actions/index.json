@@ -1,0 +1,42 @@
+{
+ "componente": "Modal Actions",
+ "tag": "ds-pgt-modal-actions",
+ "categoria": "Patterns",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions--playground.png"
+  },
+  {
+   "arquivo": "02-somente-fechar.html",
+   "nome": "Somente fechar",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--informativo.png"
+  },
+  {
+   "arquivo": "03-ao-sem-fechar-o-modal.html",
+   "nome": "Ação sem fechar o modal",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--acao-sem-fechamento.png"
+  },
+  {
+   "arquivo": "04-trs-aes.html",
+   "nome": "Três ações",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--tres-acoes.png"
+  },
+  {
+   "arquivo": "05-ao-desabilitada.html",
+   "nome": "Ação desabilitada",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--acao-desabilitada.png"
+  },
+  {
+   "arquivo": "06-modal-largo.html",
+   "nome": "Modal largo",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--modal-largo.png"
+  },
+  {
+   "arquivo": "07-sem-aes-no-rodap.html",
+   "nome": "Sem ações no rodapé",
+   "imagemEstadoAberto": "shots/components-patterns-modal-actions-examples--sem-footer.png"
+  }
+ ]
+}

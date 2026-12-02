@@ -1,0 +1,12 @@
+{
+ "componente": "Button Back To Top",
+ "tag": "ds-pgt-button-back-to-top",
+ "categoria": "Navigation",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

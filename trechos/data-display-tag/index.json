@@ -1,0 +1,57 @@
+{
+ "componente": "Tag",
+ "tag": "ds-pgt-tag",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-tipos.html",
+   "nome": "Tipos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-densidades.html",
+   "nome": "Densidades",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-status.html",
+   "nome": "Status",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-cores.html",
+   "nome": "Cores",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-removvel.html",
+   "nome": "Removível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-sem-cone.html",
+   "nome": "Sem ícone",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-largura-completa.html",
+   "nome": "Largura completa",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-contadores.html",
+   "nome": "Contadores",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-cones.html",
+   "nome": "Ícones",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

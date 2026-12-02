@@ -1,0 +1,27 @@
+{
+ "componente": "Page Redirect",
+ "tag": "ds-pgt-page-redirect",
+ "categoria": "Layout",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-acesso-no-autorizado.html",
+   "nome": "Acesso não autorizado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-sesso-expirada.html",
+   "nome": "Sessão expirada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-recurso-indisponvel.html",
+   "nome": "Recurso indisponível",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

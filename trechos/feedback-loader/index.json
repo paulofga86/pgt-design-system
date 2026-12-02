@@ -1,0 +1,27 @@
+{
+ "componente": "Loader",
+ "tag": "ds-pgt-loader",
+ "categoria": "Feedback",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-carregamento-padro.html",
+   "nome": "Carregamento padrão",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-mensagem-customizada.html",
+   "nome": "Mensagem customizada",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-mltiplas-operaes-simultneas.html",
+   "nome": "Múltiplas operações simultâneas",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

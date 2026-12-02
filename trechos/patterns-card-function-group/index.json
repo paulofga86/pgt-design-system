@@ -1,0 +1,57 @@
+{
+ "componente": "Card Function Group",
+ "tag": "ds-pgt-card-function-group",
+ "categoria": "Patterns",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-background-primary.html",
+   "nome": "Background primary",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-background-primary-only.html",
+   "nome": "Background primary only",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-background-secondary.html",
+   "nome": "Background secondary",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-background-secondary-only.html",
+   "nome": "Background secondary only",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-com-favoritos.html",
+   "nome": "Com favoritos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-ttulo-h3.html",
+   "nome": "Título H3",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-card-nico.html",
+   "nome": "Card único",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-muitos-cards.html",
+   "nome": "Muitos cards",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-sem-cards.html",
+   "nome": "Sem cards",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

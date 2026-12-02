@@ -1,0 +1,62 @@
+{
+ "componente": "Dropdown",
+ "tag": "ds-pgt-dropdown",
+ "categoria": "Controls",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": "shots/components-controls-dropdown--playground.png"
+  },
+  {
+   "arquivo": "02-uso-bsico.html",
+   "nome": "Uso básico",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--uso-basico.png"
+  },
+  {
+   "arquivo": "03-com-grupos-expansveis.html",
+   "nome": "Com grupos expansíveis",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--com-grupos.png"
+  },
+  {
+   "arquivo": "04-grupo-inicialmente-aberto.html",
+   "nome": "Grupo inicialmente aberto",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--grupo-inicialmente-aberto.png"
+  },
+  {
+   "arquivo": "05-trigger-somente-com-cone.html",
+   "nome": "Trigger somente com ícone",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--somente-icone.png"
+  },
+  {
+   "arquivo": "06-alinhamento-esquerda.html",
+   "nome": "Alinhamento à esquerda",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--alinhamento-esquerda.png"
+  },
+  {
+   "arquivo": "07-comandos-e-eventos.html",
+   "nome": "Comandos e eventos",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--comandos-e-eventos.png"
+  },
+  {
+   "arquivo": "08-trigger-customizado.html",
+   "nome": "Trigger customizado",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--trigger-customizado.png"
+  },
+  {
+   "arquivo": "09-item-customizado.html",
+   "nome": "Item customizado",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--item-customizado.png"
+  },
+  {
+   "arquivo": "10-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-muitos-itens-no-rodap-tabela-com-overflow.html",
+   "nome": "Muitos itens no rodapé (tabela com overflow)",
+   "imagemEstadoAberto": "shots/components-controls-dropdown-exemplos--muitos-itens-no-rodape.png"
+  }
+ ]
+}

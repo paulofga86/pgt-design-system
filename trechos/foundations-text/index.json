@@ -1,0 +1,67 @@
+{
+ "componente": "Text",
+ "tag": "ds-pgt-text",
+ "categoria": "Foundations",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-hierarquia-de-titulos.html",
+   "nome": "Hierarquia De Titulos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-variantes-de-texto.html",
+   "nome": "Variantes De Texto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-escala-de-tamanhos.html",
+   "nome": "Escala De Tamanhos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-pesos-tipograficos.html",
+   "nome": "Pesos Tipograficos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-entrelinhas.html",
+   "nome": "Entrelinhas",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-variante-visual-com-semantica-diferente.html",
+   "nome": "Variante Visual Com Semantica Diferente",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-tons.html",
+   "nome": "Tons",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-caixa-alta.html",
+   "nome": "Caixa Alta",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-codigo.html",
+   "nome": "Codigo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-destaque.html",
+   "nome": "Destaque",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "12-texto-secundario.html",
+   "nome": "Texto Secundario",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo</title>
+<link rel="stylesheet" href="fonts/rawline.css">
+<link rel="stylesheet" href="primeflex/primeflex.min.css">
+<link rel="stylesheet" href="govbr-ds/core.min.css">
+<link rel="stylesheet" href="fontawesome/all.min.css">
+<link rel="stylesheet" href="ds-pgt-ui/ds-pgt-ui.css">
+<style>
+  html,body{margin:0;background:#fff}
+  body{padding:20px;font-family:var(--font-family-base);font-size:var(--font-size-scale-base);color:var(--color-secondary-08)}
+  #raiz>*{max-width:100%}
+</style>
+</head>
+<body>
+<div id="raiz"></div>
+<script>
+  var alvo = document.getElementById('raiz');
+  function medir(){
+    var a = document.documentElement.scrollHeight;
+    var b = document.body.scrollHeight;
+    var c = alvo.getBoundingClientRect().height + 40;
+    parent.postMessage({ tipo: 'altura-pgt', id: window.name, altura: Math.ceil(Math.max(a, b, c)) }, '*');
+  }
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.tipo !== 'html-pgt') return;
+    alvo.innerHTML = e.data.html;
+    medir();
+    setTimeout(medir, 120);
+    setTimeout(medir, 500);
+  });
+  window.addEventListener('load', medir);
+  if (window.ResizeObserver) new ResizeObserver(medir).observe(alvo);
+  parent.postMessage({ tipo: 'pronto-pgt', id: window.name }, '*');
+</script>
+</body>
+</html>

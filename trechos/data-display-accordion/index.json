@@ -1,0 +1,62 @@
+{
+ "componente": "Accordion",
+ "tag": "ds-pgt-accordion",
+ "categoria": "Data Display",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-modo-simples.html",
+   "nome": "Modo simples",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-painel-inicialmente-aberto.html",
+   "nome": "Painel inicialmente aberto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-mltiplos-painis-abertos.html",
+   "nome": "Múltiplos painéis abertos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-activeindex-simples.html",
+   "nome": "ActiveIndex simples",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-activeindex-mltiplo.html",
+   "nome": "ActiveIndex múltiplo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-painel-desabilitado.html",
+   "nome": "Painel desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-painel-sempre-aberto.html",
+   "nome": "Painel sempre aberto",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "09-contedo-complexo.html",
+   "nome": "Conteúdo complexo",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "10-navegao-por-teclado.html",
+   "nome": "Navegação por teclado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "11-accordion-aninhado.html",
+   "nome": "Accordion aninhado",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

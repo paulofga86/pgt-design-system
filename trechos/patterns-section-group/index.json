@@ -1,0 +1,47 @@
+{
+ "componente": "Section Group",
+ "tag": "ds-pgt-section-group",
+ "categoria": "Patterns",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-painel-nico.html",
+   "nome": "Painel único",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-mltiplos-painis.html",
+   "nome": "Múltiplos painéis",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-um-painel-por-vez.html",
+   "nome": "Um painel por vez",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-painel-no-recolhvel.html",
+   "nome": "Painel não recolhível",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-com-informao-adicional-tooltip.html",
+   "nome": "Com informação adicional (tooltip)",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-com-componentes-dinmicos.html",
+   "nome": "Com componentes dinâmicos",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-ttulo-da-seo-e-rtulo-do-item-opcionais.html",
+   "nome": "Título da seção e rótulo do item opcionais",
+   "imagemEstadoAberto": null
+  }
+ ]
+}

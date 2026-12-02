@@ -1,0 +1,47 @@
+{
+ "componente": "Input Switch",
+ "tag": "ds-pgt-input-switch",
+ "categoria": "Form",
+ "exemplos": [
+  {
+   "arquivo": "01-playground.html",
+   "nome": "Playground",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "02-ligado.html",
+   "nome": "Ligado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "03-desligado.html",
+   "nome": "Desligado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "04-obrigatorio.html",
+   "nome": "Obrigatorio",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "05-com-erro.html",
+   "nome": "Com Erro",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "06-somente-leitura.html",
+   "nome": "Somente Leitura",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "07-desabilitado.html",
+   "nome": "Desabilitado",
+   "imagemEstadoAberto": null
+  },
+  {
+   "arquivo": "08-sem-label-visual.html",
+   "nome": "Sem Label Visual",
+   "imagemEstadoAberto": null
+  }
+ ]
+}
