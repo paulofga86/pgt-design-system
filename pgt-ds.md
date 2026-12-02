@@ -5,7 +5,7 @@ description: Design system oficial da PGT, sobre o gov.br DS. Use ao criar ou re
 
 # DS PGT — guia para assistentes de código
 
-O design system das telas da Procuradoria-Geral do Trabalho. É uma camada sobre o Design System do gov.br: o gov.br dá as classes `br-*` e as variáveis; a PGT dá os componentes Angular `ds-pgt-*`, os padrões de tela e os ajustes de cor.
+O design system das telas da PGT, a Plataforma de Governança Territorial. É uma camada sobre o Design System do gov.br: o gov.br dá as classes `br-*` e as variáveis; a PGT dá os componentes Angular `ds-pgt-*`, os padrões de tela e os ajustes de cor.
 
 Pilha: Angular 18, PrimeFlex, Font Awesome, fonte Rawline. Texto de interface sempre em português do Brasil.
 

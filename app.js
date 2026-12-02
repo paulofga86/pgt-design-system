@@ -339,7 +339,7 @@
       '<h2 id="tipografia">Tipografia</h2>' +
       '<p>Fonte <b>' + esc(t['--font-family-base'].valor) + '</b>. A base é ' + esc(t['--font-size-scale-base'].valor) + ', e a escala sobe e desce a partir dela.</p>' +
       '<div class="escala">' + tam.map(function (k) {
-        return '<div class="linha"><code>' + esc(k) + '</code><span style="font-size:' + t[k].valor + '">' + esc(t[k].valor) + ' · Procuradoria-Geral do Trabalho</span></div>';
+        return '<div class="linha"><code>' + esc(k) + '</code><span style="font-size:' + t[k].valor + '">' + esc(t[k].valor) + ' · Plataforma de Governança Territorial</span></div>';
       }).join('') + '</div>' +
       '<h3>Pesos</h3><div class="escala">' + pesos.map(function (k) {
         return '<div class="linha"><code>' + esc(k) + '</code><span style="font-weight:' + t[k].valor + '">' + esc(t[k].valor) + ' · Texto de exemplo</span></div>';

@@ -1,6 +1,6 @@
 # DS PGT — Design System
 
-> Design system oficial da Procuradoria-Geral do Trabalho, construído sobre o Design System do gov.br (Angular 18, PrimeFlex, Font Awesome, fonte Rawline). 54 componentes com prefixo `ds-pgt-`, 488 exemplos renderizados e 190 variáveis de estilo. Interface em português do Brasil, azul institucional #1351b4.
+> Design system oficial da PGT — Plataforma de Governança Territorial —, construído sobre o Design System do gov.br (Angular 18, PrimeFlex, Font Awesome, fonte Rawline). 54 componentes com prefixo `ds-pgt-`, 488 exemplos renderizados e 190 variáveis de estilo. Interface em português do Brasil, azul institucional #1351b4.
 
 ## Para implementar
 

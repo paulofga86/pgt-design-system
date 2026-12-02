@@ -1,6 +1,6 @@
 # DS PGT — Design System
 
-Documentação do design system oficial da Procuradoria-Geral do Trabalho, construído sobre o [Design System do gov.br](https://www.gov.br/ds/).
+Documentação do design system oficial da PGT — Plataforma de Governança Territorial —, construído sobre o [Design System do gov.br](https://www.gov.br/ds/).
 
 **Site:** https://paulofga86.github.io/pgt-design-system/
 
